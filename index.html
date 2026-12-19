@@ -1,1 +1,649 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium Property Improvement | Renovation • Repair • Restoration</title>
+  <meta
+    name="description"
+    content="Premium Property Improvement delivers calibrated soft washing, surface-safe pressure cleaning, and concrete restoration across Metro Atlanta."
+  />
+  <!-- Tailwind CSS via CDN for instant zero-build deployment -->
+  <script src="https://tailwindcss.com"></script>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link
+    href="https://googleapis.com"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["Inter", "sans-serif"],
+            display: ["Montserrat", "sans-serif"],
+          },
+          colors: {
+            brandBlue: "#1745D1",
+            brandWhite: "#F5F3EF",
+            brandRed: "#E52D42",
+            brandYellow: "#F5D52B",
+            brandPurple: "#7136A6",
+            brandCharcoal: "#171923",
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    .hero-grid {
+      background-image: linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+  </style>
+</head>
+<body class="bg-white text-brandCharcoal font-sans antialiased selection:bg-brandBlue selection:text-white">
+
+  <!-- 1. STICKY TOP NAVIGATION BAR -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Brand Logo Lockup -->
+      <a href="#overview" class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-lg bg-brandBlue flex items-center justify-center shadow-sm shrink-0">
+          <svg viewBox="0 0 64 64" class="w-8 h-8" aria-hidden="true">
+            <path d="M8 30 L32 12 L56 30" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round" />
+            <rect x="27" y="25" width="4" height="4" fill="#FFFFFF" />
+            <rect x="33" y="25" width="4" height="4" fill="#FFFFFF" />
+            <rect x="27" y="31" width="4" height="4" fill="#FFFFFF" />
+            <rect x="33" y="31" width="4" height="4" fill="#FFFFFF" />
+            <path d="M10 46 Q32 32 54 44" stroke="#E52D42" stroke-width="4" fill="none" />
+            <path d="M12 51 Q32 37 52 48" stroke="#F5D52B" stroke-width="3.5" fill="none" />
+          </svg>
+        </div>
+        <div>
+          <span class="block font-display font-extrabold text-base sm:text-lg tracking-tight text-brandCharcoal leading-tight">
+            Premium Property Improvement
+          </span>
+          <span class="block text-xs font-medium text-slate-500">
+            Renovation • Repair • Restoration
+          </span>
+        </div>
+      </a>
+
+      <!-- Center Nav Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-700">
+        <a href="#services" class="hover:text-brandBlue transition">Services</a>
+        <a href="#what-we-restore" class="hover:text-brandBlue transition">What We Restore</a>
+        <a href="#free-estimate" class="hover:text-brandBlue transition">Free Estimate</a>
+      </nav>
+
+      <!-- Top-Right Primary CTA -->
+      <button
+        type="button"
+        onclick="selectEstimate('Full Property Exterior Bundle', '')"
+        class="bg-brandBlue hover:bg-[#1237a8] text-white font-bold text-sm px-5 py-2.5 rounded-lg shadow-sm transition cursor-pointer"
+      >
+        Get Free Estimate
+      </button>
+    </div>
+  </header>
+
+  <!-- 2. DARK HERO SECTION -->
+  <section id="overview" class="relative bg-brandCharcoal text-white py-16 sm:py-24 overflow-hidden hero-grid">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+      <!-- Left Hero Column -->
+      <div class="lg:col-span-7 space-y-7">
+        <div class="inline-flex items-center gap-2.5 bg-white/5 border border-white/15 rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-slate-200">
+          <span class="w-2 h-2 rounded-full bg-brandYellow"></span>
+          <span>Precision Exterior Cleaning & Surface Care</span>
+        </div>
+
+        <h1 class="font-display text-4xl sm:text-5xl lg:text-[54px] font-black tracking-tight leading-[1.08]">
+          One Standard…
+          <span class="block text-white">Exceptionally Clean.</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+          Premium Property Improvement delivers calibrated soft washing, surface-safe pressure cleaning, and concrete restoration for Metro Atlanta homes and commercial properties—built on disciplined prep, clean water control, and dependable follow-through.
+        </p>
+
+        <!-- Dual CTA Buttons -->
+        <div class="flex flex-wrap items-center gap-4 pt-1">
+          <button
+            type="button"
+            onclick="selectEstimate('House Soft Washing', '')"
+            class="bg-brandBlue hover:bg-[#1237a8] text-white font-bold text-sm sm:text-base px-6 py-3.5 rounded-lg shadow-lg transition cursor-pointer"
+          >
+            Request a Free Estimate
+          </button>
+          <a
+            href="#services"
+            class="bg-white/5 hover:bg-white/10 border border-white/15 text-white font-bold text-sm sm:text-base px-6 py-3.5 rounded-lg transition"
+          >
+            Explore Services
+          </a>
+        </div>
+
+        <!-- 3-Column Feature Bullets -->
+        <div class="grid sm:grid-cols-3 gap-6 pt-6 border-t border-white/10">
+          <div>
+            <div class="flex items-center gap-2 font-bold text-sm text-white">
+              <span class="w-2 h-2 rounded-full bg-brandBlue"></span>
+              <span>Surface-Matched Pressure</span>
+            </div>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+              Soft wash for siding & roofs; rotary clean for concrete.
+            </p>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-2 font-bold text-sm text-white">
+              <span class="w-2 h-2 rounded-full bg-brandYellow"></span>
+              <span>Property & Plant Care</span>
+            </div>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+              Pre-wetting, rinsing, and perimeter protection on every job.
+            </p>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-2 font-bold text-sm text-white">
+              <span class="w-2 h-2 rounded-full bg-brandRed"></span>
+              <span>Clear Scope & Quotes</span>
+            </div>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+              Straightforward estimates with zero surprise add-ons.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Hero Card: Field Standard Box -->
+      <div class="lg:col-span-5">
+        <div class="bg-[#1E2230]/90 border border-white/15 rounded-2xl p-6 sm:p-7 shadow-2xl space-y-5">
+          <!-- Card Header -->
+          <div class="flex items-center justify-between gap-3 pb-4 border-b border-white/10">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-lg bg-brandBlue flex items-center justify-center font-display font-black text-white text-sm">
+                PPI
+              </div>
+              <div>
+                <span class="block text-[10px] font-extrabold uppercase tracking-widest text-brandYellow">
+                  Field Standard
+                </span>
+                <span class="block font-bold text-sm text-white">
+                  Premium Property Improvement
+                </span>
+              </div>
+            </div>
+            <span class="text-[11px] font-bold px-3 py-1 rounded-md bg-brandBlue/25 text-blue-300 border border-brandBlue/40">
+              Residential & Commercial
+            </span>
+          </div>
+
+          <!-- Inner Service Summary Box 1 -->
+          <div class="bg-brandCharcoal/80 border border-white/10 rounded-xl p-5 space-y-2">
+            <h3 class="font-bold text-base text-white">House & Siding Soft Washing</h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Targeted low-pressure treatment that lifts algae, mildew, pollen, and organic staining without forcing water behind siding or trim.
+            </p>
+          </div>
+
+          <!-- Inner Service Summary Box 2 -->
+          <div class="bg-brandCharcoal/80 border border-white/10 rounded-xl p-5 space-y-2">
+            <h3 class="font-bold text-base text-white">Driveways, Walkways & Patios</h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Even rotary surface cleaning and post-treatment to brighten weathered concrete, pavers, and entryways without striping.
+            </p>
+          </div>
+
+          <!-- Bottom Card Footer -->
+          <div class="pt-2 flex items-center justify-between text-xs">
+            <span class="text-slate-400">Fast response on all estimate requests</span>
+            <button
+              type="button"
+              onclick="selectEstimate('House Soft Washing', '')"
+              class="font-bold text-brandYellow hover:underline cursor-pointer"
+            >
+              Start Quote →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. CORE SERVICES (01–06) -->
+  <section id="services" class="py-20 sm:py-24 bg-brandWhite/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-xs font-extrabold uppercase tracking-[0.18em] text-brandBlue">
+          Core Services
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-black text-brandCharcoal mt-2 tracking-tight">
+          Purpose-Built Exterior Cleaning for Lasting Curb Appeal
+        </h2>
+        <p class="text-base text-slate-600 mt-3 leading-relaxed">
+          Every surface responds differently to pressure and cleaning chemistry. We match our method to the material so your property gets a thorough clean without damage.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card 01 -->
+        <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-brandBlue/50 transition flex flex-col justify-between">
+          <div>
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-brandBlue/10 text-brandBlue font-extrabold text-xs mb-5">01</span>
+            <h3 class="text-xl font-extrabold text-brandCharcoal">House Soft Washing</h3>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+              Gentle, effective exterior washing for vinyl, Hardie/fiber cement, painted wood, and stucco siding—removing green algae, mildew, cobwebs, and oxidation haze safely.
+            </p>
+          </div>
+          <div class="pt-6 mt-6 border-t border-slate-100">
+            <button type="button" onclick="selectEstimate('House Soft Washing', 'Vinyl, Hardie plank, brick, or stucco siding')" class="text-sm font-bold text-brandBlue hover:text-brandRed transition cursor-pointer">
+              Request House Wash Quote →
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 02 -->
+        <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-brandBlue/50 transition flex flex-col justify-between">
+          <div>
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-brandBlue/10 text-brandBlue font-extrabold text-xs mb-5">02</span>
+            <h3 class="text-xl font-extrabold text-brandCharcoal">Driveway & Concrete Cleaning</h3>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+              High-efficiency surface cleaning for driveways, sidewalks, aprons, and pool decks to clear black mildew, tire marks, dirt buildup, and weathering.
+            </p>
+          </div>
+          <div class="pt-6 mt-6 border-t border-slate-100">
+            <button type="button" onclick="selectEstimate('Driveway & Concrete Cleaning', 'Concrete driveway, sidewalk, or pool apron')" class="text-sm font-bold text-brandBlue hover:text-brandRed transition cursor-pointer">
+              Request Concrete Quote →
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 03 -->
+        <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-brandBlue/50 transition flex flex-col justify-between">
+          <div>
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-brandBlue/10 text-brandBlue font-extrabold text-xs mb-5">03</span>
+            <h3 class="text-xl font-extrabold text-brandCharcoal">Patios, Decks & Fences</h3>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+              Careful restoration for backyard gathering spaces, wood or composite decking, and privacy fencing so outdoor living areas look inviting again.
+            </p>
+          </div>
+          <div class="pt-6 mt-6 border-t border-slate-100">
+            <button type="button" onclick="selectEstimate('Patios, Decks & Fences', 'Wood/composite deck, stone patio, or privacy fence')" class="text-sm font-bold text-brandBlue hover:text-brandRed transition cursor-pointer">
+              Request Patio / Fence Quote →
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 04 -->
+        <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-brandBlue/50 transition flex flex-col justify-between">
+          <div>
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-brandBlue/10 text-brandBlue font-extrabold text-xs mb-5">04</span>
+            <h3 class="text-xl font-extrabold text-brandCharcoal">Gutter Exterior Brightening</h3>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+              Targeted exterior gutter cleaning to lift dark tiger striping, grime, and buildup along fascia lines for a crisp, finished roofline.
+            </p>
+          </div>
+          <div class="pt-6 mt-6 border-t border-slate-100">
+            <button type="button" onclick="selectEstimate('Gutter Exterior Brightening', 'Exterior aluminum gutters and fascia trim')" class="text-sm font-bold text-brandBlue hover:text-brandRed transition cursor-pointer">
+              Request Gutter Brightening →
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 05 -->
+        <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-brandBlue/50 transition flex flex-col justify-between">
+          <div>
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-brandBlue/10 text-brandBlue font-extrabold text-xs mb-5">05</span>
+            <h3 class="text-xl font-extrabold text-brandCharcoal">Commercial Storefronts & Walkways</h3>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+              Reliable exterior upkeep for storefronts, entryways, breezeways, and small commercial properties so customers walk into a clean first impression.
+            </p>
+          </div>
+          <div class="pt-6 mt-6 border-t border-slate-100">
+            <button type="button" onclick="selectEstimate('Commercial Storefronts & Walkways', 'Commercial storefront, walkway, or drive-thru pad')" class="text-sm font-bold text-brandBlue hover:text-brandRed transition cursor-pointer">
+              Request Commercial Quote →
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 06 -->
+        <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-brandBlue/50 transition flex flex-col justify-between">
+          <div>
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-brandBlue/10 text-brandBlue font-extrabold text-xs mb-5">06</span>
+            <h3 class="text-xl font-extrabold text-brandCharcoal">Full Property Exterior Bundles</h3>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+              Combine siding, driveway, walkways, and patio cleaning into a single scheduled visit for cohesive results and streamlined pricing.
+            </p>
+          </div>
+          <div class="pt-6 mt-6 border-t border-slate-100">
+            <button type="button" onclick="selectEstimate('Full Property Exterior Bundle', 'Full exterior house + driveway + walkways')" class="text-sm font-bold text-brandBlue hover:text-brandRed transition cursor-pointer">
+              Request Bundle Estimate →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. WHAT WE RESTORE — SURFACE GUIDE -->
+  <section id="what-we-restore" class="py-20 sm:py-24 bg-brandCharcoal text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-xs font-extrabold uppercase tracking-[0.18em] text-brandYellow">
+          What We Restore
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-black text-white mt-2 tracking-tight">
+          Surface Guide: Materials & Problem Areas We Treat
+        </h2>
+        <p class="text-base text-slate-300 mt-3 leading-relaxed">
+          Instead of guesswork or one-size-fits-all blasting, we select the right wash method and treatment for each surface type around your property.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Surface 1 -->
+        <div class="bg-[#1E2230]/85 border border-white/10 rounded-2xl p-7 sm:p-8 flex flex-col justify-between space-y-6">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-blue-400">Siding & Facades</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-white mt-2">
+              Vinyl, Hardie Plank, Stucco & Painted Wood
+            </h3>
+            <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+              Treats green algae, black mold spores, pollen film, and airborne grime using controlled soft-wash application and thorough rinsing.
+            </p>
+          </div>
+          <div>
+            <button type="button" onclick="selectEstimate('House Soft Washing', 'Vinyl, Hardie Plank, Stucco, or Painted Wood Siding')" class="bg-brandYellow hover:bg-[#e5c51f] text-brandCharcoal font-extrabold text-xs sm:text-sm px-5 py-3 rounded-lg shadow transition cursor-pointer">
+              Get Estimate for Siding →
+            </button>
+          </div>
+        </div>
+
+        <!-- Surface 2 -->
+        <div class="bg-[#1E2230]/85 border border-white/10 rounded-2xl p-7 sm:p-8 flex flex-col justify-between space-y-6">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-blue-400">Concrete Flatwork</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-white mt-2">
+              Driveways, Sidewalks, Curbs & Pool Aprons
+            </h3>
+            <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+              Removes embedded dirt, dark organic staining, leaf tannins, and surface buildup to restore a bright, uniform concrete finish.
+            </p>
+          </div>
+          <div>
+            <button type="button" onclick="selectEstimate('Driveway & Concrete Cleaning', 'Concrete Driveway, Sidewalks, Curbs, or Pool Apron')" class="bg-brandYellow hover:bg-[#e5c51f] text-brandCharcoal font-extrabold text-xs sm:text-sm px-5 py-3 rounded-lg shadow transition cursor-pointer">
+              Get Estimate for Concrete →
+            </button>
+          </div>
+        </div>
+
+        <!-- Surface 3 -->
+        <div class="bg-[#1E2230]/85 border border-white/10 rounded-2xl p-7 sm:p-8 flex flex-col justify-between space-y-6">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-blue-400">Outdoor Living</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-white mt-2">
+              Patios, Pavers, Decks & Privacy Fences
+            </h3>
+            <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+              Clears slippery algae, dirt accumulation, and weather wear on patios, brick/stone pavers, decks, and fencing with material-appropriate care.
+            </p>
+          </div>
+          <div>
+            <button type="button" onclick="selectEstimate('Patios, Decks & Fences', 'Patio, Brick/Stone Pavers, Deck, or Privacy Fence')" class="bg-brandYellow hover:bg-[#e5c51f] text-brandCharcoal font-extrabold text-xs sm:text-sm px-5 py-3 rounded-lg shadow transition cursor-pointer">
+              Get Estimate for Patios & Fences →
+            </button>
+          </div>
+        </div>
+
+        <!-- Surface 4 -->
+        <div class="bg-[#1E2230]/85 border border-white/10 rounded-2xl p-7 sm:p-8 flex flex-col justify-between space-y-6">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-blue-400">Trim & Commercial</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-white mt-2">
+              Gutters, Fascia, Entryways & Storefronts
+            </h3>
+            <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+              Targets exterior gutter faces, entry steps, covered walkways, and business fronts that set the tone for every visitor.
+            </p>
+          </div>
+          <div>
+            <button type="button" onclick="selectEstimate('Gutter Exterior Brightening', 'Gutters, Fascia, Entryways, or Commercial Storefront')" class="bg-brandYellow hover:bg-[#e5c51f] text-brandCharcoal font-extrabold text-xs sm:text-sm px-5 py-3 rounded-lg shadow transition cursor-pointer">
+              Get Estimate for Trim & Entryways →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FREE ESTIMATE REQUEST FORM -->
+  <section id="free-estimate" class="py-20 sm:py-24 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="text-xs font-extrabold uppercase tracking-[0.18em] text-brandBlue">
+          Free Estimate Request
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-black text-brandCharcoal mt-2 tracking-tight">
+          Tell Us About Your Property & Surfaces
+        </h2>
+        <p class="text-sm sm:text-base text-slate-600 mt-2.5">
+          Share a few details below and we will follow up with a clear, no-obligation estimate.
+        </p>
+      </div>
+
+      <div class="bg-brandWhite/70 border border-slate-200 rounded-2xl p-6 sm:p-10 shadow-sm">
+        <!-- Confirmation Message (Hidden until submit) -->
+        <div id="form-success" class="hidden py-12 text-center space-y-4">
+          <div class="w-14 h-14 rounded-full bg-brandBlue text-white flex items-center justify-center mx-auto text-2xl font-bold">
+            ✓
+          </div>
+          <h3 class="text-2xl font-black text-brandCharcoal">Estimate Request Submitted</h3>
+          <p class="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
+            Thank you, <span id="confirm-name" class="font-bold"></span>. Our Metro Atlanta exterior restoration team has received your property details and will follow up shortly with your estimate.
+          </p>
+          <button
+            type="button"
+            onclick="resetEstimateForm()"
+            class="mt-2 text-sm font-bold text-brandBlue hover:underline cursor-pointer"
+          >
+            Submit another estimate request
+          </button>
+        </div>
+
+        <!-- Form -->
+        <form id="estimate-form" onsubmit="submitEstimateForm(event)" class="space-y-5">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="fullName" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">
+                Full Name <span class="text-brandRed">*</span>
+              </label>
+              <input
+                id="fullName"
+                name="fullName"
+                type="text"
+                required
+                placeholder="Your name"
+                class="w-full bg-white px-4 py-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue"
+              />
+            </div>
+
+            <div>
+              <label for="phone" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">
+                Phone Number <span class="text-brandRed">*</span>
+              </label>
+              <input
+                id="phone"
+                name="phone"
+                type="tel"
+                required
+                placeholder="(404) 234-5678"
+                class="w-full bg-white px-4 py-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue"
+              />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="email" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">
+                Email Address
+              </label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                class="w-full bg-white px-4 py-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue"
+              />
+            </div>
+
+            <div>
+              <label for="serviceNeeded" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">
+                Service Needed
+              </label>
+              <select
+                id="serviceNeeded"
+                name="serviceNeeded"
+                class="w-full bg-white px-4 py-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue"
+              >
+                <option value="">Select a service...</option>
+                <option value="House Soft Washing">House Soft Washing</option>
+                <option value="Driveway & Concrete Cleaning">Driveway & Concrete Cleaning</option>
+                <option value="Patios, Decks & Fences">Patios, Decks & Fences</option>
+                <option value="Gutter Exterior Brightening">Gutter Exterior Brightening</option>
+                <option value="Commercial Storefronts & Walkways">Commercial Storefronts & Walkways</option>
+                <option value="Full Property Exterior Bundle">Full Property Exterior Bundle</option>
+                <option value="Renovation / Exterior Repair">Renovation / Exterior Repair</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="surfaceType" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">
+              Primary Surface Type
+            </label>
+            <input
+              id="surfaceType"
+              name="surfaceType"
+              type="text"
+              placeholder="e.g., Vinyl siding, concrete driveway, brick patio, wood fence"
+              class="w-full bg-white px-4 py-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue"
+            />
+          </div>
+
+          <div>
+            <label for="notes" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">
+              Project Notes & Location
+            </label>
+            <textarea
+              id="notes"
+              name="notes"
+              rows="4"
+              placeholder="Tell us about your city/area (e.g., Atlanta, Brookhaven, Sandy Springs), approximate size or stories, and any stains or repair needs..."
+              class="w-full bg-white px-4 py-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue"
+            ></textarea>
+          </div>
+
+          <label class="flex items-start gap-3 text-xs text-slate-600 leading-relaxed cursor-pointer">
+            <input
+              type="checkbox"
+              name="smsOptIn"
+              class="mt-0.5 rounded border-slate-300 text-brandBlue focus:ring-brandBlue"
+            />
+            <span>
+              <strong class="text-slate-800">SMS / Text Updates (Optional):</strong>
+              By checking this box, I agree to receive estimate updates, scheduling texts, and service messages from Premium Property Improvement. Message and data rates may apply; message frequency varies. Reply STOP to opt out or HELP for help.
+            </span>
+          </label>
+
+          <button
+            type="submit"
+            class="w-full bg-brandBlue hover:bg-[#1237a8] text-white font-bold text-sm sm:text-base py-4 rounded-lg shadow-md transition cursor-pointer"
+          >
+            Submit Free Estimate Request
+          </button>
+
+          <p class="text-[11px] text-center text-slate-500">
+            Your contact and property details are used strictly to prepare and follow up on your estimate request—never sold to third parties.
+          </p>
+        </form>
+      </div>
+
+      <!-- Privacy Notice -->
+      <div class="mt-6 bg-slate-50 border border-slate-200 rounded-xl p-4 text-xs text-slate-500 leading-relaxed">
+        <strong class="text-slate-700">First-Party Analytics & Tracking Notice:</strong>
+        This site uses lightweight first-party measurements and standard form submission logs to understand page visits, estimate requests, and service interest so we can improve site reliability and response quality. We do not rely on third-party ad-network cookie walls to view this page.
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. DARK FOOTER -->
+  <footer class="bg-brandCharcoal text-slate-300 py-14 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-12 gap-10">
+      <div class="md:col-span-6 space-y-3">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-lg bg-brandBlue flex items-center justify-center font-display font-black text-white text-xs">
+            PPI
+          </div>
+          <div>
+            <span class="block font-bold text-white text-base">Premium Property Improvement</span>
+            <span class="block text-xs text-slate-400">Renovation • Repair • Restoration</span>
+          </div>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-400 max-w-md leading-relaxed pt-1">
+          Serving Metro Atlanta — dedicated to disciplined exterior cleaning, surface preservation, property repairs, and straightforward customer service.
+        </p>
+      </div>
+
+      <div class="md:col-span-3 space-y-2.5 text-sm">
+        <p class="text-xs font-extrabold uppercase tracking-wider text-brandYellow">Navigation</p>
+        <ul class="space-y-2 text-slate-300">
+          <li><a href="#overview" class="hover:text-white transition">Overview</a></li>
+          <li><a href="#services" class="hover:text-white transition">Services</a></li>
+          <li><a href="#what-we-restore" class="hover:text-white transition">What We Restore</a></li>
+          <li><a href="#free-estimate" class="hover:text-white transition">Request Free Estimate</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-3 space-y-2.5 text-sm">
+        <p class="text-xs font-extrabold uppercase tracking-wider text-brandYellow">Property Divisions</p>
+        <ul class="space-y-2 text-slate-300">
+          <li>Exterior Restoration & Washing</li>
+          <li>Property Renovation & Painting</li>
+          <li>General Repair & Maintenance</li>
+          <li class="text-xs text-slate-500 pt-2">© 2026 Premium Property Improvement</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function selectEstimate(service, surface) {
+      const serviceSelect = document.getElementById("serviceNeeded");
+      const surfaceInput = document.getElementById("surfaceType");
+      if (serviceSelect && service) serviceSelect.value = service;
+      if (surfaceInput && surface) surfaceInput.value = surface;
+      document.getElementById("free-estimate").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function submitEstimateForm(e) {
+      e.preventDefault();
+      const nameVal = document.getElementById("fullName").value || "Neighbor";
+      document.getElementById("confirm-name").textContent = nameVal;
+      document.getElementById("estimate-form").classList.add("hidden");
+      document.getElementById("form-success").classList.remove("hidden");
+    }
+
+    function resetEstimateForm() {
+      document.getElementById("estimate-form").reset();
+      document.getElementById("form-success").classList.add("hidden");
+      document.getElementById("estimate-form").classList.remove("hidden");
+    }
+  </script>
+</body>
+</html>
 
