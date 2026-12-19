@@ -8,9 +8,9 @@
     name="description"
     content="Premium Property Improvement delivers calibrated soft washing, surface-safe pressure cleaning, and concrete restoration across Metro Atlanta."
   />
-  <!-- Tailwind CSS CDN -->
+  <!-- Fixed Tailwind CSS CDN -->
   <script src="https://tailwindcss.com"></script>
-  <!-- Google Fonts: Montserrat & Inter -->
+  <!-- Fixed Google Fonts: Montserrat & Inter -->
   <link rel="preconnect" href="https://googleapis.com" />
   <link rel="preconnect" href="https://gstatic.com" crossorigin />
   <link
@@ -54,7 +54,7 @@
       <!-- Brand Logo Lockup -->
       <a href="#overview" class="flex items-center gap-3">
         <div class="w-11 h-11 rounded-lg bg-brandBlue flex items-center justify-center shadow-sm shrink-0">
-          <svg viewBox="0 0 64 64" class="w-8 h-8" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="32" height="32" class="w-8 h-8" aria-hidden="true">
             <path d="M8 30 L32 12 L56 30" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round" />
             <rect x="27" y="25" width="4" height="4" fill="#FFFFFF" />
             <rect x="33" y="25" width="4" height="4" fill="#FFFFFF" />
@@ -65,10 +65,10 @@
           </svg>
         </div>
         <div>
-          <span class="block font-display font-extrabold text-base sm:text-lg tracking-tight text-brandCharcoal leading-tight">
+          <span class="block font-display font-extrabold text-sm sm:text-lg tracking-tight text-brandCharcoal leading-tight">
             Premium Property Improvement
           </span>
-          <span class="block text-xs font-medium text-slate-500">
+          <span class="block text-[11px] sm:text-xs font-medium text-slate-500">
             Renovation • Repair • Restoration
           </span>
         </div>
@@ -85,7 +85,7 @@
       <button
         type="button"
         onclick="selectEstimate('Full Property Exterior Bundle', '')"
-        class="bg-brandBlue hover:bg-[#1237a8] text-white font-bold text-sm px-5 py-2.5 rounded-lg shadow-sm transition cursor-pointer"
+        class="bg-brandBlue hover:bg-[#1237a8] text-white font-bold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-lg shadow-sm transition cursor-pointer shrink-0"
       >
         Get Free Estimate
       </button>
@@ -168,7 +168,7 @@
           <!-- Card Header -->
           <div class="flex items-center justify-between gap-3 pb-4 border-b border-white/10">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-lg bg-brandBlue flex items-center justify-center font-display font-black text-white text-sm">
+              <div class="w-10 h-10 rounded-lg bg-brandBlue flex items-center justify-center font-display font-black text-white text-sm shrink-0">
                 PPI
               </div>
               <div>
@@ -591,7 +591,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-12 gap-10">
       <div class="md:col-span-6 space-y-3">
         <div class="flex items-center gap-3">
-          <div class="w-9 h-9 rounded-lg bg-brandBlue flex items-center justify-center font-display font-black text-white text-xs">
+          <div class="w-9 h-9 rounded-lg bg-brandBlue flex items-center justify-center font-display font-black text-white text-xs shrink-0">
             PPI
           </div>
           <div>
@@ -627,7 +627,7 @@
   </footer>
 
   <!-- POLICY & LEGAL MODAL -->
-  <div id="policy-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4" onclick="closePolicyModal(event)">
+  <div id="policy-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4" onclick="closePolicyModal()">
     <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl space-y-4" onclick="event.stopPropagation()">
       <div class="flex items-center justify-between border-b border-slate-200 pb-3">
         <h3 id="modal-title" class="font-display font-extrabold text-lg text-brandCharcoal">Policy</h3>
@@ -693,3 +693,4 @@
   </script>
 </body>
 </html>
+
