@@ -14,20 +14,20 @@
   <style>
     :root {
       --royal-blue: #1745D1;
-      --royal-blue-dark: #0F329E;
+      --royal-blue-dark: #1033A1;
+      --royal-blue-tint: rgba(23, 69, 209, 0.08);
       --clean-white: #F5F3EF;
       --pure-white: #FFFFFF;
       --vibrant-red: #E52D42;
-      --vibrant-red-hover: #C81E32;
       --bright-yellow: #F5D52B;
-      --deep-purple: #7136A6;
       --deep-charcoal: #171923;
       --charcoal-surface: #1F2230;
       --slate-text: #4A5568;
       --light-muted: #CBD5E1;
+      --border-subtle: #E2E8F0;
       --radius: 8px;
-      --shadow-sm: 0 2px 10px rgba(23, 25, 35, 0.08);
-      --shadow-md: 0 12px 30px rgba(23, 25, 35, 0.16);
+      --shadow-sm: 0 2px 10px rgba(23, 25, 35, 0.06);
+      --shadow-md: 0 12px 30px rgba(23, 25, 35, 0.10);
     }
 
     * {
@@ -61,13 +61,12 @@
       padding: 0 20px;
     }
 
-    /* Non-Black Top Utility Bar (Electric Royal Blue) */
+    /* Top Utility Bar (Royal Blue) */
     .top-bar {
-      background-color: var(--royal-blue-dark);
+      background-color: var(--royal-blue);
       color: var(--pure-white);
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       padding: 9px 0;
-      border-bottom: 3px solid var(--bright-yellow);
     }
 
     .top-bar-inner {
@@ -97,24 +96,24 @@
     }
 
     .top-bar-contacts a:hover {
-      color: var(--bright-yellow);
+      text-decoration: underline;
     }
 
-    /* Sticky Header (Clean White - Not Black) */
+    /* Sticky Header (Clean White) */
     header {
       background-color: var(--pure-white);
       position: sticky;
       top: 0;
       z-index: 1000;
       box-shadow: var(--shadow-sm);
-      border-bottom: 1px solid rgba(23, 69, 209, 0.12);
+      border-bottom: 1px solid var(--border-subtle);
     }
 
     .nav-inner {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      height: 78px;
+      height: 76px;
     }
 
     .logo-lockup {
@@ -165,56 +164,49 @@
       color: var(--deep-charcoal);
     }
 
-    .nav-links a:hover {
+    .nav-links a:not(.btn):hover {
       color: var(--royal-blue);
     }
 
+    /* Unified Button System (Consistent Electric Royal Blue) */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 12px 24px;
+      padding: 13px 24px;
       border-radius: var(--radius);
       font-family: 'Montserrat', sans-serif;
       font-weight: 800;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       text-transform: uppercase;
       letter-spacing: 0.04em;
       cursor: pointer;
-      border: none;
-      transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      border: 2px solid var(--royal-blue);
+      transition: transform 0.15s ease, background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
     }
 
     .btn:active {
       transform: translateY(1px);
     }
 
-    .btn-red {
-      background-color: var(--vibrant-red);
-      color: var(--pure-white);
-      box-shadow: 0 4px 14px rgba(229, 45, 66, 0.35);
-    }
-
-    .btn-red:hover {
-      background-color: var(--vibrant-red-hover);
-    }
-
-    .btn-blue {
+    .btn-primary {
       background-color: var(--royal-blue);
       color: var(--pure-white);
+      box-shadow: 0 4px 12px rgba(23, 69, 209, 0.22);
     }
 
-    .btn-blue:hover {
+    .btn-primary:hover {
       background-color: var(--royal-blue-dark);
+      border-color: var(--royal-blue-dark);
     }
 
-    .btn-yellow {
-      background-color: var(--bright-yellow);
-      color: var(--deep-charcoal);
+    .btn-outline {
+      background-color: transparent;
+      color: var(--royal-blue);
     }
 
-    .btn-yellow:hover {
-      background-color: #e5c41b;
+    .btn-outline:hover {
+      background-color: var(--royal-blue-tint);
     }
 
     /* Alternating Theme Sections */
@@ -223,17 +215,22 @@
       color: var(--deep-charcoal);
     }
 
+    .section-white {
+      background-color: var(--pure-white);
+      color: var(--deep-charcoal);
+    }
+
     .section-dark {
       background-color: var(--deep-charcoal);
       color: var(--pure-white);
     }
 
-    /* Hero Section (Royal Blue Brand Hero) */
+    /* Cleaner, Calm Hero Section (Light Mode Architectural Layout) */
     .hero {
-      background: linear-gradient(135deg, var(--royal-blue) 0%, #0D2A82 100%);
-      color: var(--pure-white);
-      padding: 68px 0 84px;
-      position: relative;
+      background-color: var(--clean-white);
+      color: var(--deep-charcoal);
+      padding: 60px 0 76px;
+      border-bottom: 1px solid var(--border-subtle);
     }
 
     .hero-grid {
@@ -243,63 +240,67 @@
       align-items: center;
     }
 
-    .hero-pill {
+    .hero-eyebrow {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background-color: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      padding: 6px 14px;
-      border-radius: 999px;
+      font-family: 'Montserrat', sans-serif;
       font-size: 0.78rem;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-bottom: 18px;
+      letter-spacing: 0.1em;
+      color: var(--royal-blue);
+      margin-bottom: 14px;
     }
 
-    .hero-pill .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background-color: var(--bright-yellow);
+    .hero-eyebrow .accent-bar {
+      width: 22px;
+      height: 3px;
+      background-color: var(--vibrant-red);
+      border-radius: 2px;
     }
 
     .hero h1 {
-      font-size: clamp(2.1rem, 4vw, 3.25rem);
+      font-size: clamp(2rem, 3.8vw, 3.05rem);
       font-weight: 900;
-      line-height: 1.08;
+      line-height: 1.1;
       margin-bottom: 18px;
+      color: var(--deep-charcoal);
       text-transform: uppercase;
     }
 
     .hero h1 span {
-      color: var(--bright-yellow);
+      color: var(--royal-blue);
     }
 
     .hero p {
-      font-size: 1.1rem;
-      color: rgba(255, 255, 255, 0.94);
+      font-size: 1.06rem;
+      color: var(--slate-text);
       margin-bottom: 28px;
-      max-width: 580px;
+      max-width: 560px;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 32px;
+      gap: 12px;
+      margin-bottom: 30px;
     }
 
     .hero-trust-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 20px;
+      gap: 18px;
       font-size: 0.88rem;
       font-weight: 600;
-      color: rgba(255, 255, 255, 0.95);
-      border-top: 1px solid rgba(255, 255, 255, 0.22);
+      color: var(--deep-charcoal);
+      border-top: 1px solid var(--border-subtle);
       padding-top: 18px;
+    }
+
+    .hero-trust-row span {
+      color: var(--royal-blue);
+      font-weight: 800;
     }
 
     /* Quote Card in Hero */
@@ -309,13 +310,14 @@
       border-radius: 12px;
       padding: 28px;
       box-shadow: var(--shadow-md);
-      border-top: 6px solid var(--vibrant-red);
+      border: 1px solid var(--border-subtle);
+      border-top: 5px solid var(--royal-blue);
     }
 
     .quote-card h2 {
-      font-size: 1.45rem;
+      font-size: 1.38rem;
       font-weight: 900;
-      color: var(--royal-blue);
+      color: var(--deep-charcoal);
       margin-bottom: 4px;
       text-transform: uppercase;
     }
@@ -345,6 +347,7 @@
       border-radius: 6px;
       font-family: inherit;
       font-size: 0.95rem;
+      background-color: var(--pure-white);
       transition: border-color 0.2s;
     }
 
@@ -390,19 +393,19 @@
 
     /* Section Base */
     section {
-      padding: 80px 0;
+      padding: 76px 0;
     }
 
     .section-header {
       text-align: center;
-      max-width: 740px;
-      margin: 0 auto 48px;
+      max-width: 720px;
+      margin: 0 auto 44px;
     }
 
     .section-eyebrow {
       display: inline-block;
       font-family: 'Montserrat', sans-serif;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.14em;
@@ -415,40 +418,41 @@
     }
 
     .section-header h2 {
-      font-size: clamp(1.85rem, 3vw, 2.45rem);
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
       font-weight: 900;
       text-transform: uppercase;
       margin-bottom: 12px;
     }
 
-    .section-light .section-header p {
+    .section-light .section-header p,
+    .section-white .section-header p {
       color: var(--slate-text);
-      font-size: 1.05rem;
+      font-size: 1.02rem;
     }
 
     .section-dark .section-header p {
       color: var(--light-muted);
-      font-size: 1.05rem;
+      font-size: 1.02rem;
     }
 
-    /* Filter Tabs (Light Section) */
+    /* Filter Tabs */
     .division-tabs {
       display: flex;
       justify-content: center;
-      gap: 12px;
+      gap: 10px;
       flex-wrap: wrap;
       margin-bottom: 36px;
     }
 
     .tab-btn {
-      padding: 10px 20px;
+      padding: 9px 18px;
       border-radius: 999px;
-      border: 2px solid var(--royal-blue);
+      border: 1.5px solid var(--royal-blue);
       background: var(--pure-white);
       color: var(--royal-blue);
       font-family: 'Montserrat', sans-serif;
       font-weight: 800;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       text-transform: uppercase;
       cursor: pointer;
       transition: all 0.2s;
@@ -471,7 +475,8 @@
       border-radius: 12px;
       padding: 28px;
       box-shadow: var(--shadow-sm);
-      border-bottom: 5px solid var(--royal-blue);
+      border: 1px solid var(--border-subtle);
+      border-top: 4px solid var(--royal-blue);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -479,20 +484,8 @@
     }
 
     .service-card:hover {
-      transform: translateY(-4px);
+      transform: translateY(-3px);
       box-shadow: var(--shadow-md);
-    }
-
-    .service-card.softwash {
-      border-bottom-color: var(--bright-yellow);
-    }
-
-    .service-card.specialty {
-      border-bottom-color: var(--vibrant-red);
-    }
-
-    .service-card.commercial {
-      border-bottom-color: var(--deep-purple);
     }
 
     .card-badge {
@@ -504,30 +497,12 @@
       padding: 4px 10px;
       border-radius: 4px;
       margin-bottom: 14px;
-    }
-
-    .badge-pressure {
-      background-color: rgba(23, 69, 209, 0.1);
+      background-color: var(--royal-blue-tint);
       color: var(--royal-blue);
     }
 
-    .badge-soft {
-      background-color: rgba(245, 213, 43, 0.25);
-      color: #856B00;
-    }
-
-    .badge-specialty {
-      background-color: rgba(229, 45, 66, 0.1);
-      color: var(--vibrant-red);
-    }
-
-    .badge-commercial {
-      background-color: rgba(113, 54, 166, 0.12);
-      color: var(--deep-purple);
-    }
-
     .service-card h3 {
-      font-size: 1.25rem;
+      font-size: 1.22rem;
       font-weight: 800;
       margin-bottom: 10px;
       color: var(--deep-charcoal);
@@ -571,7 +546,7 @@
       border-radius: 12px;
       padding: 32px;
       border: 1px solid rgba(255, 255, 255, 0.08);
-      border-top: 5px solid var(--royal-blue);
+      border-top: 4px solid var(--royal-blue);
     }
 
     .method-card.soft {
@@ -579,7 +554,7 @@
     }
 
     .method-card h3 {
-      font-size: 1.4rem;
+      font-size: 1.35rem;
       font-weight: 800;
       margin-bottom: 10px;
       text-transform: uppercase;
@@ -587,7 +562,7 @@
 
     .method-card p {
       color: var(--light-muted);
-      font-size: 0.96rem;
+      font-size: 0.95rem;
       margin-bottom: 18px;
     }
 
@@ -596,7 +571,7 @@
     }
 
     .method-list li {
-      padding: 7px 0;
+      padding: 8px 0;
       font-size: 0.92rem;
       display: flex;
       align-items: center;
@@ -623,12 +598,12 @@
     .ba-container {
       position: relative;
       width: 100%;
-      height: 380px;
+      height: 360px;
       border-radius: 12px;
       overflow: hidden;
       box-shadow: var(--shadow-md);
       user-select: none;
-      border: 4px solid var(--royal-blue);
+      border: 3px solid var(--royal-blue);
     }
 
     .ba-layer {
@@ -650,7 +625,7 @@
       color: var(--pure-white);
       width: 50%;
       overflow: hidden;
-      border-right: 4px solid var(--bright-yellow);
+      border-right: 3px solid var(--bright-yellow);
     }
 
     .ba-tag {
@@ -660,7 +635,7 @@
       border-radius: 4px;
       font-family: 'Montserrat', sans-serif;
       font-weight: 800;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 0.08em;
     }
@@ -704,8 +679,9 @@
       width: 44px;
       height: 44px;
       border-radius: 50%;
-      background-color: var(--bright-yellow);
-      color: var(--deep-charcoal);
+      background-color: var(--royal-blue);
+      color: var(--pure-white);
+      border: 3px solid var(--pure-white);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -717,19 +693,19 @@
 
     /* Dark Mode Section: Package Bundle Banner */
     .bundle-box {
-      background: linear-gradient(135deg, var(--charcoal-surface) 0%, #25293A 100%);
+      background-color: var(--charcoal-surface);
       border-radius: 14px;
-      padding: 44px;
+      padding: 40px;
       display: grid;
       grid-template-columns: 1.4fr 0.6fr;
       gap: 28px;
       align-items: center;
-      border-left: 8px solid var(--bright-yellow);
-      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-left: 6px solid var(--royal-blue);
     }
 
     .bundle-box h3 {
-      font-size: 1.8rem;
+      font-size: 1.7rem;
       font-weight: 900;
       text-transform: uppercase;
       margin-bottom: 10px;
@@ -742,15 +718,25 @@
 
     .bundle-box p {
       color: var(--light-muted);
-      font-size: 1rem;
+      font-size: 0.98rem;
     }
 
-    /* Light Mode Footer (Clean White + Royal Blue Accent) */
+    .bundle-box .btn-outline {
+      color: var(--pure-white);
+      border-color: rgba(255, 255, 255, 0.35);
+    }
+
+    .bundle-box .btn-outline:hover {
+      background-color: rgba(255, 255, 255, 0.08);
+      border-color: var(--pure-white);
+    }
+
+    /* Light Mode Footer */
     footer {
       background-color: var(--pure-white);
       color: var(--deep-charcoal);
       padding: 60px 0 28px;
-      border-top: 6px solid var(--royal-blue);
+      border-top: 5px solid var(--royal-blue);
     }
 
     .footer-grid {
@@ -784,7 +770,7 @@
     }
 
     .footer-bottom {
-      border-top: 1px solid #E2E8F0;
+      border-top: 1px solid var(--border-subtle);
       padding-top: 20px;
       display: flex;
       justify-content: space-between;
@@ -809,7 +795,7 @@
 </head>
 <body>
 
-  <!-- Non-Black Top Utility Bar (Royal Blue) -->
+  <!-- Top Utility Bar -->
   <div class="top-bar">
     <div class="container top-bar-inner">
       <div class="top-bar-badge">
@@ -822,7 +808,7 @@
     </div>
   </div>
 
-  <!-- Non-Black Sticky Header (Clean White) -->
+  <!-- Sticky Header (Clean White) -->
   <header>
     <div class="container nav-inner">
       <a href="#" class="logo-lockup" aria-label="Premium Property Improvement Home">
@@ -849,40 +835,40 @@
         <a href="#services">Wash Services</a>
         <a href="#process">Soft vs. Pressure</a>
         <a href="#results">Before & After</a>
-        <a href="#quote" class="btn btn-red">Get Free Quote</a>
+        <a href="#quote" class="btn btn-primary">Get Free Quote</a>
       </nav>
     </div>
   </header>
 
-  <!-- SECTION 1 (ROYAL BLUE HERO): Pressure Washing & Soft Washing -->
+  <!-- SECTION 1 (CLEAN LIGHT HERO): Calm, High-Trust Layout -->
   <section class="hero" id="quote">
     <div class="container hero-grid">
       <div>
-        <div class="hero-pill">
-          <span class="dot"></span>
-          <span>Residential & Commercial Exterior Cleaning • Metro Atlanta</span>
+        <div class="hero-eyebrow">
+          <span class="accent-bar"></span>
+          <span>Metro Atlanta Exterior Cleaning</span>
         </div>
         <h1>
           High-Power <span>Pressure Washing</span> & Safe House <span>Soft Washing</span>
         </h1>
         <p>
-          Restore instant curb appeal and protect your exterior surfaces. We remove stubborn Georgia red clay, green algae, black streaks, and grime from concrete, siding, roofs, decks, and commercial properties.
+          Restore instant curb appeal without risking surface damage. We safely remove Georgia red clay, green algae, black streaks, and grime from concrete, siding, roofs, decks, and commercial properties.
         </p>
         <div class="hero-actions">
-          <a href="#services" class="btn btn-yellow">View Wash Services</a>
-          <a href="tel:6788155277" class="btn btn-red">Call (678) 815-5277</a>
+          <a href="#services" class="btn btn-primary">View Wash Services</a>
+          <a href="tel:6788155277" class="btn btn-outline">Call (678) 815-5277</a>
         </div>
         <div class="hero-trust-row">
-          <div>✓ Safe Low-Pressure Soft Wash</div>
-          <div>✓ Commercial Rotary Surface Cleaners</div>
-          <div>✓ Fast Same-Day Quotes</div>
+          <div><span>✓</span> Low-Pressure House Soft Wash</div>
+          <div><span>✓</span> Commercial Surface Cleaners</div>
+          <div><span>✓</span> Same-Day Fast Quotes</div>
         </div>
       </div>
 
       <!-- Instant Wash Estimate Form -->
       <div class="quote-card">
         <h2>Request a Wash Quote</h2>
-        <p>Check the exterior surfaces you want cleaned for fast pricing.</p>
+        <p>Select the exterior surfaces you need cleaned for fast pricing.</p>
         <form id="estimateForm">
           <div class="form-group">
             <label for="fullName">Full Name *</label>
@@ -925,20 +911,20 @@
               </label>
             </div>
           </div>
-          <button type="submit" class="btn btn-red" style="width: 100%; margin-top: 6px;">Get My Free Estimate</button>
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 6px;">Get My Free Estimate</button>
           <div id="formStatus" class="form-status"></div>
         </form>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 2 (LIGHT MODE): Core Pressure & Soft Washing Services -->
-  <section class="section-light" id="services">
+  <!-- SECTION 2 (PURE WHITE): Core Pressure & Soft Washing Services -->
+  <section class="section-white" id="services">
     <div class="container">
       <div class="section-header">
         <span class="section-eyebrow">Exterior Restoration Specialists</span>
         <h2>Pressure & Soft Washing Services</h2>
-        <p>Every surface requires the right pressure and cleaning chemistry. Filter below to explore our residential and commercial exterior wash services.</p>
+        <p>Every exterior material requires calibrated pressure and proper cleaning chemistry. Filter below to explore our residential and commercial wash services.</p>
       </div>
 
       <div class="division-tabs" role="tablist">
@@ -949,10 +935,10 @@
       </div>
 
       <div class="services-grid">
-        <!-- Card 1: Concrete & Hardscapes -->
+        <!-- Card 1 -->
         <div class="service-card" data-category="pressure">
           <div>
-            <span class="card-badge badge-pressure">High-Flow Surface Cleaning</span>
+            <span class="card-badge">High-Flow Surface Cleaning</span>
             <h3>Driveways, Sidewalks & Concrete</h3>
             <p>Commercial rotary surface cleaners and targeted pre-treatments lift deep-set Georgia red clay, algae, tire marks, and organic stains evenly without zebra stripes.</p>
             <ul class="service-list">
@@ -962,13 +948,13 @@
               <li>Pool Decks & Retaining Walls</li>
             </ul>
           </div>
-          <a href="#quote" class="btn btn-blue" onclick="selectService('Driveway & Concrete Washing')">Quote Concrete Wash</a>
+          <a href="#quote" class="btn btn-primary" onclick="selectService('Driveway & Concrete Washing')">Quote Concrete Wash</a>
         </div>
 
-        <!-- Card 2: House Soft Washing -->
-        <div class="service-card softwash" data-category="softwash">
+        <!-- Card 2 -->
+        <div class="service-card" data-category="softwash">
           <div>
-            <span class="card-badge badge-soft">Low-Pressure Soft Wash</span>
+            <span class="card-badge">Low-Pressure Soft Wash</span>
             <h3>House Siding & Roof Washing</h3>
             <p>Gentle, biodegradable soft wash solutions neutralize algae, mildew, and black streaks at the root without risking high-pressure damage to siding or shingles.</p>
             <ul class="service-list">
@@ -978,13 +964,13 @@
               <li>Soffits, Fascia & Exterior Trim</li>
             </ul>
           </div>
-          <a href="#quote" class="btn btn-blue" onclick="selectService('House Exterior Soft Wash')">Quote House Soft Wash</a>
+          <a href="#quote" class="btn btn-primary" onclick="selectService('House Exterior Soft Wash')">Quote House Soft Wash</a>
         </div>
 
-        <!-- Card 3: Decks, Fences & Gutters -->
-        <div class="service-card specialty" data-category="softwash">
+        <!-- Card 3 -->
+        <div class="service-card" data-category="softwash">
           <div>
-            <span class="card-badge badge-specialty">Wood & Detail Care</span>
+            <span class="card-badge">Wood & Detail Care</span>
             <h3>Decks, Fences & Gutter Brightening</h3>
             <p>Restore weathered wood fibers and strip oxidized tiger stripes from aluminum gutters to make your entire exterior look freshly maintained.</p>
             <ul class="service-list">
@@ -994,13 +980,13 @@
               <li>Exterior Gutter Oxidation Removal</li>
             </ul>
           </div>
-          <a href="#quote" class="btn btn-red" onclick="selectService('Deck, Fence & Patio Cleaning')">Quote Deck & Fence Wash</a>
+          <a href="#quote" class="btn btn-primary" onclick="selectService('Deck, Fence & Patio Cleaning')">Quote Deck & Fence Wash</a>
         </div>
 
-        <!-- Card 4: Commercial Washing -->
-        <div class="service-card commercial" data-category="commercial">
+        <!-- Card 4 -->
+        <div class="service-card" data-category="commercial">
           <div>
-            <span class="card-badge badge-commercial">Commercial & HOA</span>
+            <span class="card-badge">Commercial & HOA</span>
             <h3>Storefronts, Dumpster Pads & Fleets</h3>
             <p>Scheduled or one-time exterior cleaning for retail centers, restaurants, HOA common areas, and multi-family properties across Metro Atlanta.</p>
             <ul class="service-list">
@@ -1010,13 +996,13 @@
               <li>Drive-Thrus & Parking Lot Curbs</li>
             </ul>
           </div>
-          <a href="#quote" class="btn btn-blue" style="background-color: var(--deep-purple);" onclick="selectService('Commercial Exterior Cleaning')">Quote Commercial Wash</a>
+          <a href="#quote" class="btn btn-primary" onclick="selectService('Commercial Exterior Cleaning')">Quote Commercial Wash</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 3 (DARK MODE): Why Soft Washing vs. Pressure Washing Matters -->
+  <!-- SECTION 3 (DARK MODE): Soft Wash vs. Pressure Wash Comparison -->
   <section class="section-dark" id="process">
     <div class="container">
       <div class="section-header">
@@ -1090,8 +1076,8 @@
           <p>Combine a full House Soft Wash with Driveway & Sidewalk Pressure Washing in a single visit. Get your entire exterior spotless at a bundled rate.</p>
         </div>
         <div style="display: flex; flex-direction: column; gap: 10px;">
-          <a href="#quote" class="btn btn-red" style="width: 100%;" onclick="selectBundle()">Claim Package Quote</a>
-          <a href="tel:6788155277" class="btn btn-yellow" style="width: 100%;">Call (678) 815-5277</a>
+          <a href="#quote" class="btn btn-primary" style="width: 100%;" onclick="selectBundle()">Claim Package Quote</a>
+          <a href="tel:6788155277" class="btn btn-outline" style="width: 100%;">Call (678) 815-5277</a>
         </div>
       </div>
     </div>
