@@ -439,105 +439,127 @@
       font-weight: 900;
     }
 
-    /* Light Mode Section: Interactive Before/After Restoration Slider */
-    .ba-wrapper {
-      max-width: 860px;
-      margin: 0 auto;
+    /* Light Mode Section: High-Converting Pricing Pitch */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+      align-items: stretch;
     }
 
-    .ba-container {
-      position: relative;
-      width: 100%;
-      height: 360px;
-      border-radius: 12px;
-      overflow: hidden;
-      box-shadow: var(--shadow-md);
-      user-select: none;
-      border: 3px solid var(--royal-blue);
-    }
-
-    .ba-layer {
-      position: absolute;
-      inset: 0;
+    .pricing-card {
+      background: var(--pure-white);
+      border-radius: 14px;
+      padding: 32px 28px;
+      border: 1px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
-      justify-content: flex-end;
-      padding: 24px;
+      justify-content: space-between;
+      position: relative;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
-    .ba-after {
-      background: linear-gradient(135deg, #E2E8F0 0%, #F8FAFC 50%, #CBD5E1 100%);
-      color: var(--deep-charcoal);
+    .pricing-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
     }
 
-    .ba-before {
-      background: linear-gradient(135deg, #3F4238 0%, #585B4C 50%, #2C2E27 100%);
-      color: var(--pure-white);
-      width: 50%;
-      overflow: hidden;
-      border-right: 3px solid var(--bright-yellow);
+    .pricing-card.featured {
+      border: 2.5px solid var(--royal-blue);
+      box-shadow: var(--shadow-md);
     }
 
-    .ba-tag {
+    .pricing-badge {
       position: absolute;
-      top: 20px;
-      padding: 6px 14px;
-      border-radius: 4px;
+      top: -13px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: var(--royal-blue);
+      color: var(--pure-white);
+      font-size: 0.72rem;
       font-weight: 800;
-      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 5px 14px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .pricing-tier-name {
+      font-size: 1.15rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: var(--deep-charcoal);
+      margin-bottom: 6px;
+    }
+
+    .pricing-tier-desc {
+      font-size: 0.9rem;
+      color: var(--slate-text);
+      margin-bottom: 20px;
+    }
+
+    .pricing-amount-wrap {
+      padding: 18px 0;
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 22px;
+    }
+
+    .pricing-from {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.08em;
+      color: var(--slate-text);
+      margin-bottom: 2px;
     }
 
-    .tag-before {
-      left: 20px;
-      background-color: var(--deep-charcoal);
-      color: var(--bright-yellow);
-    }
-
-    .tag-after {
-      right: 20px;
-      background-color: var(--royal-blue);
-      color: var(--pure-white);
-    }
-
-    .ba-caption {
-      background: rgba(23, 25, 35, 0.88);
-      color: var(--pure-white);
-      padding: 10px 14px;
-      border-radius: 6px;
-      max-width: 340px;
-      font-size: 0.85rem;
-    }
-
-    .ba-slider-input {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      opacity: 0;
-      cursor: ew-resize;
-      z-index: 10;
-    }
-
-    .ba-handle {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      background-color: var(--royal-blue);
-      color: var(--pure-white);
-      border: 3px solid var(--pure-white);
-      display: flex;
-      align-items: center;
-      justify-content: center;
+    .pricing-amount {
+      font-family: "Arial Black", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 2.4rem;
       font-weight: 900;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
-      pointer-events: none;
-      z-index: 5;
+      line-height: 1.05;
+      color: var(--royal-blue);
+    }
+
+    .pricing-note-inline {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--vibrant-red);
+      margin-left: 6px;
+    }
+
+    .pricing-features {
+      list-style: none;
+      margin-bottom: 26px;
+    }
+
+    .pricing-features li {
+      font-size: 0.9rem;
+      padding: 7px 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      color: var(--deep-charcoal);
+      font-weight: 500;
+    }
+
+    .pricing-features li::before {
+      content: "✓";
+      color: var(--royal-blue);
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    .pricing-footnote {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 0.88rem;
+      color: var(--slate-text);
+      font-weight: 500;
     }
 
     /* Dark Mode Section: Package Bundle Banner */
@@ -777,9 +799,6 @@
       .hero-actions, .hero-trust-row {
         justify-content: flex-start;
       }
-      .ba-container {
-        height: 300px;
-      }
       .service-checkboxes {
         grid-template-columns: 1fr;
       }
@@ -814,7 +833,7 @@
       <nav class="nav-links">
         <a href="#services">Wash Services</a>
         <a href="#process">Soft vs. Pressure</a>
-        <a href="#results">Before & After</a>
+        <a href="#pricing">Pricing</a>
         <a href="#quote" class="btn btn-primary" style="padding: 11px 22px;">Get Free Estimate</a>
       </nav>
     </div>
@@ -953,33 +972,77 @@
     </div>
   </section>
 
-  <!-- SECTION 4 (LIGHT MODE): Interactive Before/After Restoration Preview -->
-  <section class="section-light" id="results">
+  <!-- SECTION 4 (LIGHT MODE): High-Converting Pricing Pitch -->
+  <section class="section-light" id="pricing">
     <div class="container">
       <div class="section-header">
-        <span class="section-eyebrow">Visible Transformation</span>
-        <h2>See The Difference</h2>
-        <p>Drag the slider below to compare heavy organic buildup against a sanitized, post-treated surface.</p>
+        <span class="section-eyebrow">Upfront, Honest Pricing</span>
+        <h2>Simple Rates. Zero Surprises.</h2>
+        <p>Straightforward package pricing based on your property size and surface needs—with no hidden fees, pushy upsells, or guesswork.</p>
       </div>
 
-      <div class="ba-wrapper">
-        <div class="ba-container" id="baContainer">
-          <div class="ba-layer ba-after">
-            <span class="ba-tag tag-after">After Wash</span>
-            <div class="ba-caption" style="margin-left: auto;">
-              <strong>Bright, Sanitized Surface:</strong> Commercial rotary surface cleaning + post-treatment removes algae spores at the root.
+      <div class="pricing-grid">
+        <!-- Tier 1 -->
+        <div class="pricing-card">
+          <div>
+            <h3 class="pricing-tier-name">Driveway &amp; Concrete Wash</h3>
+            <p class="pricing-tier-desc">Fast, even restoration for high-traffic flatwork and entryways.</p>
+            <div class="pricing-amount-wrap">
+              <span class="pricing-from">Starting At</span>
+              <span class="pricing-amount">$199</span>
             </div>
+            <ul class="pricing-features">
+              <li>Standard 2-car concrete driveway</li>
+              <li>Rotary surface clean for streak-free finish</li>
+              <li>Targeted pre- &amp; post-treatment</li>
+              <li>Front walkway &amp; curb rinse included</li>
+            </ul>
           </div>
-          <div class="ba-layer ba-before" id="baBefore">
-            <span class="ba-tag tag-before">Before Wash</span>
-            <div class="ba-caption">
-              <strong>Algae, Clay & Organic Buildup:</strong> Years of Georgia humidity, pollen, and red clay staining.
+          <a href="#quote" class="btn btn-outline" style="width: 100%;" onclick="selectService('Driveway & Concrete Washing')">Lock In My Quote</a>
+        </div>
+
+        <!-- Tier 2 (Featured) -->
+        <div class="pricing-card featured">
+          <span class="pricing-badge">Most Popular • Save 15%</span>
+          <div>
+            <h3 class="pricing-tier-name">House + Driveway Bundle</h3>
+            <p class="pricing-tier-desc">Our best-value exterior refresh for instant, whole-home curb appeal.</p>
+            <div class="pricing-amount-wrap">
+              <span class="pricing-from">Starting At</span>
+              <span class="pricing-amount">$425</span>
+              <span class="pricing-note-inline">15% Off</span>
             </div>
+            <ul class="pricing-features">
+              <li>Full exterior low-pressure house soft wash</li>
+              <li>Concrete driveway &amp; front walkway clean</li>
+              <li>Soffits, fascia &amp; exterior trim rinsed</li>
+              <li>Plant-safe pre-wetting &amp; fresh-water rinse</li>
+            </ul>
           </div>
-          <div class="ba-handle" id="baHandle">↔</div>
-          <input type="range" min="5" max="95" value="50" class="ba-slider-input" id="baSlider" aria-label="Slide to compare before and after pressure washing" />
+          <a href="#quote" class="btn btn-primary" style="width: 100%;" onclick="selectService('House Exterior Soft Wash')">Claim Bundle Pricing</a>
+        </div>
+
+        <!-- Tier 3 -->
+        <div class="pricing-card">
+          <div>
+            <h3 class="pricing-tier-name">Complete Property Reset</h3>
+            <p class="pricing-tier-desc">Deep exterior sanitation designed for maximum protection and longevity.</p>
+            <div class="pricing-amount-wrap">
+              <span class="pricing-from">Starting At</span>
+              <span class="pricing-amount">$699</span>
+            </div>
+            <ul class="pricing-features">
+              <li>Full house soft wash &amp; concrete flatwork</li>
+              <li>Roof soft wash OR deck/fence restoration</li>
+              <li>Exterior gutter brightening included</li>
+              <li>100% satisfaction walkthrough guarantee</li>
+            </ul>
+          </div>
+          <a href="#quote" class="btn btn-outline" style="width: 100%;" onclick="selectService('Roof Soft Washing')">Get Custom Quote</a>
         </div>
       </div>
+
+      <p class="pricing-footnote">Final pricing is confirmed same-day using exact property measurements—always upfront before any work begins.</p>
     </div>
   </section>
 
@@ -1103,17 +1166,6 @@
   </footer>
 
   <script>
-    const baSlider = document.getElementById('baSlider');
-    const baBefore = document.getElementById('baBefore');
-    const baHandle = document.getElementById('baHandle');
-    if (baSlider && baBefore && baHandle) {
-      baSlider.addEventListener('input', (e) => {
-        const val = e.target.value;
-        baBefore.style.width = val + '%';
-        baHandle.style.left = val + '%';
-      });
-    }
-
     function selectService(serviceName) {
       const checkboxes = document.querySelectorAll('#quoteForm input[name="service"]');
       checkboxes.forEach((cb) => {
