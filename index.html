@@ -256,9 +256,28 @@
       padding-top: 24px;
     }
 
-    .hero-trust-row span {
-      color: var(--royal-blue);
-      font-weight: 800;
+    .hero-trust-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-trust-marker {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      transform: rotate(45deg);
+      background-color: var(--royal-blue);
+      flex-shrink: 0;
+    }
+
+    .hero-trust-marker.red {
+      background-color: var(--vibrant-red);
+    }
+
+    .hero-trust-marker.yellow {
+      background-color: var(--bright-yellow);
+      outline: 1.5px solid var(--deep-charcoal);
     }
 
     /* Section Base */
@@ -835,7 +854,7 @@
     </div>
   </header>
 
-  <!-- SECTION 1 (CLEAN LIGHT HERO): Confident, High-Converting Headline & Copy -->
+  <!-- SECTION 1 (CLEAN LIGHT HERO): Updated Headline, Copy & Trust Markers -->
   <section class="hero">
     <div class="container hero-inner">
       <div class="hero-eyebrow">
@@ -843,19 +862,19 @@
         <span>Metro Atlanta Pressure Washing & Soft Washing</span>
       </div>
       <h1>
-        <span>Exceptionally Clean</span> Exteriors. Built To Shine.
+        <span>Exceptionally Clean Exteriors.</span>...Lasting Curb Appeal
       </h1>
       <p>
-        Transform dull, weathered concrete, siding, roofs, and decks in a single visit. Our commercial soft-wash and rotary surface systems lift stubborn Georgia red clay, algae, and black streaks—delivering instant curb appeal with upfront estimate pricing.
+        Transform dull, weathered concrete, siding, roofs, and decks in a single visit. Our soft-wash and rotary surface systems lift stubborn red clay, algae, and black streaks—delivering instant curb appeal with upfront estimate pricing.
       </p>
       <div class="hero-actions">
         <a href="#quote" class="btn btn-primary">Get a Free Estimate</a>
         <a href="tel:6788155277" class="btn btn-outline">Call or Text (678) 815-5277</a>
       </div>
       <div class="hero-trust-row">
-        <div><span>✓</span> Surface-Matched Wash Chemistry</div>
-        <div><span>✓</span> Commercial Rotary & Soft-Wash Systems</div>
-        <div><span>✓</span> Same-Day Estimates • Licensed & Insured</div>
+        <div class="hero-trust-item"><span class="hero-trust-marker"></span> Surface-Matched Wash Chemistry</div>
+        <div class="hero-trust-item"><span class="hero-trust-marker red"></span> Commercial Rotary & Soft-Wash Systems</div>
+        <div class="hero-trust-item"><span class="hero-trust-marker yellow"></span> Same-Day Estimates • Licensed & Insured</div>
       </div>
     </div>
   </section>
@@ -1086,162 +1105,90 @@
               </label>
               <label class="check-pill">
                 <input type="checkbox" name="service" value="Deck, Fence & Patio Cleaning" />
-                <span>Deck / Fence / Patio</span>
-              </label>
-              <label class="check-pill">
-                <input type="checkbox" name="service" value="Gutter Brightening" />
-                <span>Gutter Brightening</span>
-              </label>
-              <label class="check-pill">
-                <input type="checkbox" name="service" value="Commercial Exterior Cleaning" />
-                <span>Commercial Property</span>
+                <span>Decks & Fences</span>
               </label>
             </div>
           </div>
 
-          <div class="form-group">
-            <label for="notes">Property Details or Notes (Optional)</label>
-            <textarea id="notes" class="form-control" rows="3" placeholder="e.g., 2-story vinyl siding + 2-car concrete driveway..."></textarea>
-          </div>
-
-          <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 0.95rem;">
-            Send My Free Estimate →
-          </button>
-
-          <div class="form-status" id="formStatus"></div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Request Free Estimate</button>
+          <div class="form-status" id="formStatus">Thanks! Your estimate request has been received.</div>
         </form>
       </div>
     </div>
   </section>
 
-  <!-- Light Mode Footer -->
   <footer>
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a href="#" class="logo-lockup" style="margin-bottom: 14px;">
-            <svg width="46" height="36" viewBox="0 0 120 90" fill="none" xmlns="http://w3.org">
-              <path d="M18 46L62 12L108 46H92L62 24L32 46H18Z" fill="#1745D1"/>
-              <rect x="36" y="18" width="10" height="16" fill="#1745D1"/>
-              <rect x="55" y="34" width="6" height="6" fill="#171923"/>
-              <rect x="63" y="34" width="6" height="6" fill="#171923"/>
-              <rect x="55" y="42" width="6" height="6" fill="#171923"/>
-              <rect x="63" y="42" width="6" height="6" fill="#171923"/>
-              <path d="M8 76C14 52 44 42 84 54C50 48 22 57 12 78L8 76Z" fill="#1745D1"/>
-              <path d="M12 80C20 58 48 49 86 59C53 54 26 62 16 82L12 80Z" fill="#E52D42"/>
-              <path d="M16 84C25 64 52 55 88 64C56 60 30 67 20 86L16 84Z" fill="#F5D52B"/>
-            </svg>
-            <div class="logo-text-group">
-              <span class="logo-title">Premium Property</span>
-              <span class="logo-sub">Improvement</span>
-              <span class="logo-tagline">Pressure Washing • Soft Washing</span>
-            </div>
-          </a>
-          <p style="font-size: 0.92rem; color: var(--slate-text); max-width: 380px;">
-            Metro Atlanta's exterior cleaning and surface restoration specialists. Delivering high-curb-appeal results for homeowners, HOAs, and commercial properties.
-          </p>
+          <h4>Premium Property Improvement</h4>
+          <p style="color: var(--slate-text); font-size: 0.94rem;">Residential & commercial pressure washing and soft washing across Metro Atlanta.</p>
         </div>
-
         <div>
-          <h4>Wash Services</h4>
+          <h4>Services</h4>
           <ul class="footer-links">
-            <li><a href="#services">Concrete & Driveway Cleaning</a></li>
-            <li><a href="#services">Low-Pressure House Washing</a></li>
-            <li><a href="#services">Roof Algae & Streak Removal</a></li>
+            <li><a href="#services">Concrete & Driveways</a></li>
+            <li><a href="#services">House & Roof Soft Wash</a></li>
             <li><a href="#services">Decks, Fences & Gutters</a></li>
-            <li><a href="#services">Commercial & HOA Flatwork</a></li>
           </ul>
         </div>
-
         <div>
-          <h4>Contact & Hours</h4>
+          <h4>Contact</h4>
           <ul class="footer-links">
-            <li><strong>Phone:</strong> <a href="tel:6788155277">(678) 815-5277</a></li>
-            <li><strong>Email:</strong> <a href="mailto:info@ppimprove.com">info@ppimprove.com</a></li>
-            <li><strong>Web:</strong> <a href="https://ppimprove.com">ppimprove.com</a></li>
-            <li><strong>Area:</strong> Metro Atlanta, GA</li>
-            <li><strong>Hours:</strong> Mon–Sat: 7:00 AM – 7:00 PM</li>
+            <li><a href="tel:6788155277">(678) 815-5277</a></li>
+            <li><a href="mailto:info@ppimprove.com">info@ppimprove.com</a></li>
           </ul>
         </div>
       </div>
-
       <div class="footer-bottom">
-        <span>© 2026 Premium Property Improvement LLC. All Rights Reserved.</span>
-        <span>Licensed & Insured • Metro Atlanta, Georgia</span>
+        <span>© 2026 Premium Property Improvement</span>
+        <span>Licensed & Insured</span>
       </div>
     </div>
   </footer>
 
   <script>
-    // Interactive Before/After Slider
-    const slider = document.getElementById('baSlider');
-    const beforeLayer = document.getElementById('baBefore');
-    const handle = document.getElementById('baHandle');
-
-    if (slider && beforeLayer && handle) {
-      slider.addEventListener('input', (e) => {
+    const baSlider = document.getElementById('baSlider');
+    const baBefore = document.getElementById('baBefore');
+    const baHandle = document.getElementById('baHandle');
+    if (baSlider && baBefore && baHandle) {
+      baSlider.addEventListener('input', (e) => {
         const val = e.target.value;
-        beforeLayer.style.width = val + '%';
-        handle.style.left = val + '%';
+        baBefore.style.width = val + '%';
+        baHandle.style.left = val + '%';
       });
     }
 
-    // Service Filter Tabs
-    const tabBtns = document.querySelectorAll('.tab-btn');
-    const serviceCards = document.querySelectorAll('.service-card');
-
-    tabBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        tabBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        const filter = btn.dataset.filter;
-
-        serviceCards.forEach(card => {
-          if (filter === 'all' || card.dataset.category === filter) {
-            card.style.display = 'flex';
-          } else {
-            card.style.display = 'none';
-          }
+    const tabs = document.querySelectorAll('.tab-btn');
+    const cards = document.querySelectorAll('.service-card');
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        tabs.forEach((t) => t.classList.remove('active'));
+        tab.classList.add('active');
+        const filter = tab.dataset.filter;
+        cards.forEach((card) => {
+          card.style.display = (filter === 'all' || card.dataset.category === filter) ? 'flex' : 'none';
         });
       });
     });
 
-    // Pre-select Service from Card CTA Click
     function selectService(serviceName) {
-      const checkboxes = document.querySelectorAll('input[name="service"]');
-      let matched = false;
-      checkboxes.forEach(cb => {
-        if (cb.value === serviceName) {
+      const checkboxes = document.querySelectorAll('#quoteForm input[name="service"]');
+      checkboxes.forEach((cb) => {
+        if (cb.value.toLowerCase().includes(serviceName.toLowerCase().split(' ')[0])) {
           cb.checked = true;
-          matched = true;
         }
       });
-      if (!matched) {
-        const notes = document.getElementById('notes');
-        if (notes && !notes.value.includes(serviceName)) {
-          notes.value = (notes.value ? notes.value + ' | ' : '') + 'Interested in: ' + serviceName;
-        }
-      }
     }
 
-    // Estimate Form Submission Handler
     const quoteForm = document.getElementById('quoteForm');
     const formStatus = document.getElementById('formStatus');
-
-    if (quoteForm) {
+    if (quoteForm && formStatus) {
       quoteForm.addEventListener('submit', (e) => {
         e.preventDefault();
-        const name = document.getElementById('fullName').value.trim();
-        const phone = document.getElementById('phone').value.trim();
-        const zip = document.getElementById('zipCode').value.trim();
-        const selected = Array.from(document.querySelectorAll('input[name="service"]:checked')).map(el => el.value);
-
         formStatus.style.display = 'block';
-        formStatus.innerHTML = `Thank you, <strong>${name}</strong>! Your free estimate request for <strong>${selected.join(', ') || 'Exterior Cleaning'}</strong> (${zip}) is ready. We will reach out to <strong>${phone}</strong> shortly.`;
-        quoteForm.reset();
       });
     }
   </script>
 </body>
 </html>
-
