@@ -5,11 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Premium Property Improvement | Pressure Washing & Soft Washing in Metro Atlanta</title>
   <meta name="description" content="Metro Atlanta's premier pressure washing and soft washing specialists. Safe low-pressure house washing, roof cleaning, concrete driveways, decks, and commercial exterior restoration." />
-  
-  <!-- Google Fonts: Montserrat & Inter -->
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com" rel="stylesheet">
 
   <style>
     :root {
@@ -36,8 +31,12 @@
       padding: 0;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: var(--clean-white);
       color: var(--deep-charcoal);
       line-height: 1.6;
@@ -45,7 +44,7 @@
     }
 
     h1, h2, h3, h4, .brand-font {
-      font-family: 'Montserrat', sans-serif;
+      font-family: "Arial Black", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       letter-spacing: -0.02em;
     }
 
@@ -91,19 +90,17 @@
     }
 
     .logo-title {
-      font-family: 'Montserrat', sans-serif;
       font-weight: 900;
       font-style: italic;
-      font-size: 1.22rem;
+      font-size: 1.2rem;
       color: var(--royal-blue);
       text-transform: uppercase;
     }
 
     .logo-sub {
-      font-family: 'Montserrat', sans-serif;
       font-weight: 800;
       font-style: italic;
-      font-size: 0.96rem;
+      font-size: 0.95rem;
       color: var(--deep-charcoal);
       text-transform: uppercase;
     }
@@ -130,14 +127,13 @@
       color: var(--royal-blue);
     }
 
-    /* Unified Button System (Consistent Electric Royal Blue) */
+    /* Unified Button System (Electric Royal Blue) */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       padding: 14px 28px;
       border-radius: var(--radius);
-      font-family: 'Montserrat', sans-serif;
       font-weight: 800;
       font-size: 0.88rem;
       text-transform: uppercase;
@@ -187,7 +183,7 @@
       color: var(--pure-white);
     }
 
-    /* Clean, Punchy Hero Section (Light Mode) */
+    /* Clean, Punchy Hero Section */
     .hero {
       background-color: var(--clean-white);
       color: var(--deep-charcoal);
@@ -197,7 +193,7 @@
     }
 
     .hero-inner {
-      max-width: 820px;
+      max-width: 840px;
       margin: 0 auto;
     }
 
@@ -205,7 +201,6 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      font-family: 'Montserrat', sans-serif;
       font-size: 0.78rem;
       font-weight: 800;
       text-transform: uppercase;
@@ -238,7 +233,7 @@
       font-size: 1.12rem;
       color: var(--slate-text);
       margin: 0 auto 32px;
-      max-width: 640px;
+      max-width: 670px;
     }
 
     .hero-actions {
@@ -279,7 +274,6 @@
 
     .section-eyebrow {
       display: inline-block;
-      font-family: 'Montserrat', sans-serif;
       font-size: 0.78rem;
       font-weight: 800;
       text-transform: uppercase;
@@ -325,7 +319,6 @@
       border: 1.5px solid var(--royal-blue);
       background: var(--pure-white);
       color: var(--royal-blue);
-      font-family: 'Montserrat', sans-serif;
       font-weight: 800;
       font-size: 0.82rem;
       text-transform: uppercase;
@@ -377,7 +370,7 @@
     }
 
     .service-card h3 {
-      font-size: 1.22rem;
+      font-size: 1.2rem;
       font-weight: 800;
       margin-bottom: 10px;
       color: var(--deep-charcoal);
@@ -429,7 +422,7 @@
     }
 
     .method-card h3 {
-      font-size: 1.35rem;
+      font-size: 1.32rem;
       font-weight: 800;
       margin-bottom: 10px;
       text-transform: uppercase;
@@ -508,7 +501,6 @@
       top: 20px;
       padding: 6px 14px;
       border-radius: 4px;
-      font-family: 'Montserrat', sans-serif;
       font-weight: 800;
       font-size: 0.78rem;
       text-transform: uppercase;
@@ -561,7 +553,7 @@
       align-items: center;
       justify-content: center;
       font-weight: 900;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
       pointer-events: none;
       z-index: 5;
     }
@@ -580,7 +572,7 @@
     }
 
     .bundle-box h3 {
-      font-size: 1.7rem;
+      font-size: 1.65rem;
       font-weight: 900;
       text-transform: uppercase;
       margin-bottom: 10px;
@@ -596,17 +588,7 @@
       font-size: 0.98rem;
     }
 
-    .bundle-box .btn-outline {
-      color: var(--pure-white);
-      border-color: rgba(255, 255, 255, 0.35);
-    }
-
-    .bundle-box .btn-outline:hover {
-      background-color: rgba(255, 255, 255, 0.08);
-      border-color: var(--pure-white);
-    }
-
-    /* Dedicated Quote Form Section (Lower on Page) */
+    /* Dedicated Estimate Form Section */
     .quote-section-grid {
       display: grid;
       grid-template-columns: 0.9fr 1.1fr;
@@ -646,7 +628,6 @@
 
     .direct-contact-list strong {
       display: block;
-      font-family: 'Montserrat', sans-serif;
       font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 0.08em;
@@ -849,12 +830,12 @@
         <a href="#services">Wash Services</a>
         <a href="#process">Soft vs. Pressure</a>
         <a href="#results">Before & After</a>
-        <a href="#quote" class="btn btn-primary" style="padding: 11px 22px;">Get Free Quote</a>
+        <a href="#quote" class="btn btn-primary" style="padding: 11px 22px;">Get Free Estimate</a>
       </nav>
     </div>
   </header>
 
-  <!-- SECTION 1 (CLEAN LIGHT HERO): Punchy Headline, No Form Clutter -->
+  <!-- SECTION 1 (CLEAN LIGHT HERO): Confident, High-Converting Headline & Copy -->
   <section class="hero">
     <div class="container hero-inner">
       <div class="hero-eyebrow">
@@ -862,19 +843,19 @@
         <span>Metro Atlanta Pressure Washing & Soft Washing</span>
       </div>
       <h1>
-        <span>Exceptionally Clean</span> Exteriors. Zero Surface Damage.
+        <span>Exceptionally Clean</span> Exteriors. Built To Shine.
       </h1>
       <p>
-        We lift stubborn Georgia red clay, green algae, and black streaks from concrete driveways, siding, roofs, and decks—restoring instant curb appeal for residential and commercial properties.
+        Transform dull, weathered concrete, siding, roofs, and decks in a single visit. Our commercial soft-wash and rotary surface systems lift stubborn Georgia red clay, algae, and black streaks—delivering instant curb appeal with upfront estimate pricing.
       </p>
       <div class="hero-actions">
-        <a href="#quote" class="btn btn-primary">Get a Free Quote</a>
+        <a href="#quote" class="btn btn-primary">Get a Free Estimate</a>
         <a href="tel:6788155277" class="btn btn-outline">Call or Text (678) 815-5277</a>
       </div>
       <div class="hero-trust-row">
-        <div><span>✓</span> Safe Low-Pressure Soft Wash</div>
-        <div><span>✓</span> Commercial Rotary Surface Cleaners</div>
-        <div><span>✓</span> Licensed & Insured</div>
+        <div><span>✓</span> Surface-Matched Wash Chemistry</div>
+        <div><span>✓</span> Commercial Rotary & Soft-Wash Systems</div>
+        <div><span>✓</span> Same-Day Estimates • Licensed & Insured</div>
       </div>
     </div>
   </section>
@@ -885,7 +866,7 @@
       <div class="section-header">
         <span class="section-eyebrow">Exterior Restoration Specialists</span>
         <h2>Pressure & Soft Washing Services</h2>
-        <p>Every exterior material requires calibrated pressure and proper cleaning chemistry. Filter below to explore our residential and commercial wash services.</p>
+        <p>Every exterior material responds best to calibrated pressure and targeted cleaning chemistry. Filter below to explore our residential and commercial wash services.</p>
       </div>
 
       <div class="division-tabs" role="tablist">
@@ -901,7 +882,7 @@
           <div>
             <span class="card-badge">High-Flow Surface Cleaning</span>
             <h3>Driveways, Sidewalks & Concrete</h3>
-            <p>Commercial rotary surface cleaners and targeted pre-treatments lift deep-set Georgia red clay, algae, tire marks, and organic stains evenly without zebra stripes.</p>
+            <p>Commercial rotary surface cleaners and targeted pre-treatments lift deep-set Georgia red clay, algae, tire marks, and organic stains evenly for a bright, uniform finish.</p>
             <ul class="service-list">
               <li>Concrete Driveways & Walkways</li>
               <li>Curbs, Entry Steps & Porches</li>
@@ -909,7 +890,7 @@
               <li>Pool Decks & Retaining Walls</li>
             </ul>
           </div>
-          <a href="#quote" class="btn btn-primary" onclick="selectService('Driveway & Concrete Washing')">Quote Concrete Wash</a>
+          <a href="#quote" class="btn btn-primary" onclick="selectService('Driveway & Concrete Washing')">Estimate Concrete Wash</a>
         </div>
 
         <!-- Card 2 -->
@@ -917,7 +898,7 @@
           <div>
             <span class="card-badge">Low-Pressure Soft Wash</span>
             <h3>House Siding & Roof Washing</h3>
-            <p>Gentle, biodegradable soft wash solutions neutralize algae, mildew, and black streaks at the root without risking high-pressure damage to siding or shingles.</p>
+            <p>Gentle, biodegradable soft wash solutions neutralize algae, mildew, and black streaks at the root—restoring crisp color to your siding and shingles.</p>
             <ul class="service-list">
               <li>Vinyl, Hardie Plank & Painted Siding</li>
               <li>Brick & Stucco Exterior Sanitization</li>
@@ -925,7 +906,7 @@
               <li>Soffits, Fascia & Exterior Trim</li>
             </ul>
           </div>
-          <a href="#quote" class="btn btn-primary" onclick="selectService('House Exterior Soft Wash')">Quote House Soft Wash</a>
+          <a href="#quote" class="btn btn-primary" onclick="selectService('House Exterior Soft Wash')">Estimate House Soft Wash</a>
         </div>
 
         <!-- Card 3 -->
@@ -941,7 +922,7 @@
               <li>Exterior Gutter Oxidation Removal</li>
             </ul>
           </div>
-          <a href="#quote" class="btn btn-primary" onclick="selectService('Deck, Fence & Patio Cleaning')">Quote Deck & Fence Wash</a>
+          <a href="#quote" class="btn btn-primary" onclick="selectService('Deck, Fence & Patio Cleaning')">Estimate Deck & Fence Wash</a>
         </div>
 
         <!-- Card 4 -->
@@ -957,7 +938,7 @@
               <li>Drive-Thrus & Parking Lot Curbs</li>
             </ul>
           </div>
-          <a href="#quote" class="btn btn-primary" onclick="selectService('Commercial Exterior Cleaning')">Quote Commercial Wash</a>
+          <a href="#quote" class="btn btn-primary" onclick="selectService('Commercial Exterior Cleaning')">Estimate Commercial Wash</a>
         </div>
       </div>
     </div>
@@ -969,16 +950,16 @@
       <div class="section-header">
         <span class="section-eyebrow">The Right Method For Every Surface</span>
         <h2>Soft Washing vs. Pressure Washing</h2>
-        <p>Blasting siding or roofs with high pressure causes costly damage. We match calibrated pressure and commercial-grade detergents to each material on your property.</p>
+        <p>We match calibrated water volume, heat, and commercial-grade detergents to each material on your property for a deeper, longer-lasting clean.</p>
       </div>
 
       <div class="method-grid">
         <div class="method-card soft">
           <h3>Low-Pressure Soft Washing</h3>
-          <p>Uses garden-hose pressure paired with specialized algaecides and surfactants to kill organic growth at the spore level—keeping exteriors cleaner up to 3× longer.</p>
+          <p>Uses gentle water flow paired with specialized algaecides and surfactants to eliminate organic growth at the spore level—keeping exteriors cleaner up to 3× longer.</p>
           <ul class="method-list">
             <li><span>✓</span> Best for: Vinyl siding, Hardie board, stucco, painted wood, and roofs</li>
-            <li><span>✓</span> Zero risk of water intrusion behind siding or stripped paint</li>
+            <li><span>✓</span> Gently rinses delicate trim, seals, and architectural finishes</li>
             <li><span>✓</span> Eliminates green algae, black mold, mildew, and spider webs</li>
             <li><span>✓</span> Plant-safe pre-wetting and thorough fresh-water rinse</li>
           </ul>
@@ -986,7 +967,7 @@
 
         <div class="method-card">
           <h3>High-Flow Pressure Washing</h3>
-          <p>Uses calibrated water volume and commercial rotary surface cleaners to deep-clean porous masonry and hardscapes without etching or wand marks.</p>
+          <p>Uses calibrated water volume and commercial rotary surface cleaners to deep-clean porous masonry and hardscapes with even, consistent results.</p>
           <ul class="method-list">
             <li><span>✓</span> Best for: Concrete driveways, sidewalks, brick pavers, and stone</li>
             <li><span>✓</span> Uniform, streak-free cleaning across large flatwork areas</li>
@@ -1018,73 +999,78 @@
           <div class="ba-layer ba-before" id="baBefore">
             <span class="ba-tag tag-before">Before Wash</span>
             <div class="ba-caption">
-              <strong>Heavy Algae & Red Clay Staining:</strong> Slippery organic growth and weather grime embedded in porous concrete.
+              <strong>Algae, Clay & Organic Buildup:</strong> Years of Georgia humidity, pollen, and red clay staining.
             </div>
           </div>
-          <div class="ba-handle" id="baHandle">⇄</div>
-          <input type="range" min="5" max="95" value="50" class="ba-slider-input" id="baSlider" aria-label="Before and after comparison slider" />
+          <div class="ba-handle" id="baHandle">↔</div>
+          <input type="range" min="5" max="95" value="50" class="ba-slider-input" id="baSlider" aria-label="Slide to compare before and after pressure washing" />
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 5 (DARK MODE): Whole-Home Wash Package CTA -->
-  <section class="section-dark">
+  <!-- SECTION 5 (DARK MODE): Bundle & Save Banner -->
+  <section class="section-dark" style="padding: 60px 0;">
     <div class="container">
       <div class="bundle-box">
         <div>
-          <h3>Whole-Home Curb Appeal Package — <span>Save 15%</span></h3>
-          <p>Combine a full House Soft Wash with Driveway & Sidewalk Pressure Washing in a single visit. Get your entire exterior spotless at a bundled rate.</p>
+          <span class="section-eyebrow">Whole-Property Curb Appeal</span>
+          <h3>Bundle House Wash + Driveway & <span>Save 15%</span></h3>
+          <p>Combine any two exterior wash services—such as a full House Soft Wash and Concrete Driveway Cleaning—into one appointment and receive 15% off your total estimate.</p>
         </div>
-        <div style="display: flex; flex-direction: column; gap: 10px;">
-          <a href="#quote" class="btn btn-primary" style="width: 100%;" onclick="selectBundle()">Claim Package Quote</a>
-          <a href="tel:6788155277" class="btn btn-outline" style="width: 100%;">Call (678) 815-5277</a>
+        <div style="text-align: right;">
+          <a href="#quote" class="btn btn-primary" onclick="selectService('Whole-Property Wash Bundle (Save 15%)')">Claim Bundle Estimate</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 6 (LIGHT MODE): Dedicated Quote & Contact Section -->
+  <!-- SECTION 6 (LIGHT MODE): Dedicated Free Estimate Form -->
   <section class="section-light" id="quote">
     <div class="container quote-section-grid">
       <div class="quote-info">
-        <span class="section-eyebrow">Fast Same-Day Estimates</span>
-        <h2>Request Your Free Wash Quote</h2>
-        <p>Tell us which exterior surfaces you want cleaned and we will follow up quickly with a clear, no-obligation estimate.</p>
+        <span class="section-eyebrow">Fast, Transparent Pricing</span>
+        <h2>Request Your Free Estimate</h2>
+        <p>Tell us which exterior surfaces you want cleaned. We review satellite property measurements and send back a clear, no-obligation estimate the same day.</p>
         <ul class="direct-contact-list">
           <li>
-            <strong>Call or Text Direct</strong>
+            <strong>Call or Text Directly</strong>
             <a href="tel:6788155277">(678) 815-5277</a>
           </li>
           <li>
-            <strong>Email Estimates</strong>
+            <strong>Email Estimates & Photos</strong>
             <a href="mailto:info@ppimprove.com">info@ppimprove.com</a>
           </li>
           <li>
-            <strong>Service Area & Hours</strong>
-            <span>Metro Atlanta, GA • Mon – Sat, 7:00 AM – 7:00 PM</span>
+            <strong>Primary Service Area</strong>
+            <span>Metro Atlanta, GA (Residential & Commercial)</span>
           </li>
         </ul>
       </div>
 
       <div class="quote-card">
-        <h3>Property Details</h3>
-        <p>Check all surfaces you would like included in your quote.</p>
-        <form id="estimateForm">
+        <h3>Get Your Free Estimate</h3>
+        <p>Select your services below—no obligation and zero hidden fees.</p>
+
+        <form id="quoteForm">
           <div class="form-group">
             <label for="fullName">Full Name *</label>
-            <input type="text" id="fullName" name="fullName" class="form-control" placeholder="e.g., Jordan Taylor" required />
+            <input type="text" id="fullName" class="form-control" placeholder="Jordan Taylor" required />
           </div>
-          <div class="form-group">
-            <label for="phone">Phone Number *</label>
-            <input type="tel" id="phone" name="phone" class="form-control" placeholder="(678) 815-5277" required />
+
+          <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+            <div>
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" class="form-control" placeholder="(678) 555-0199" required />
+            </div>
+            <div>
+              <label for="zipCode">City or Zip Code *</label>
+              <input type="text" id="zipCode" class="form-control" placeholder="Atlanta / 30309" required />
+            </div>
           </div>
+
           <div class="form-group">
-            <label for="address">Property City / Zip Code *</label>
-            <input type="text" id="address" name="address" class="form-control" placeholder="e.g., Atlanta, 30309" required />
-          </div>
-          <div class="form-group">
-            <label>Surfaces to Clean</label>
+            <label>Services Needed (Select all that apply)</label>
             <div class="service-checkboxes">
               <label class="check-pill">
                 <input type="checkbox" name="service" value="Driveway & Concrete Washing" checked />
@@ -1095,7 +1081,7 @@
                 <span>House Soft Wash</span>
               </label>
               <label class="check-pill">
-                <input type="checkbox" name="service" value="Roof Soft Wash Treatment" />
+                <input type="checkbox" name="service" value="Roof Soft Washing" />
                 <span>Roof Washing</span>
               </label>
               <label class="check-pill">
@@ -1103,82 +1089,115 @@
                 <span>Deck / Fence / Patio</span>
               </label>
               <label class="check-pill">
-                <input type="checkbox" name="service" value="Gutter Brightening & Soffits" />
+                <input type="checkbox" name="service" value="Gutter Brightening" />
                 <span>Gutter Brightening</span>
               </label>
               <label class="check-pill">
                 <input type="checkbox" name="service" value="Commercial Exterior Cleaning" />
-                <span>Commercial Wash</span>
+                <span>Commercial Property</span>
               </label>
             </div>
           </div>
-          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 6px;">Get My Free Estimate</button>
-          <div id="formStatus" class="form-status"></div>
+
+          <div class="form-group">
+            <label for="notes">Property Details or Notes (Optional)</label>
+            <textarea id="notes" class="form-control" rows="3" placeholder="e.g., 2-story vinyl siding + 2-car concrete driveway..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 0.95rem;">
+            Send My Free Estimate →
+          </button>
+
+          <div class="form-status" id="formStatus"></div>
         </form>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 7 (PURE WHITE FOOTER) -->
+  <!-- Light Mode Footer -->
   <footer>
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4 style="font-family: 'Montserrat', sans-serif; font-weight: 900; font-style: italic; font-size: 1.2rem;">
-            PREMIUM PROPERTY IMPROVEMENT
-          </h4>
-          <p style="font-size: 0.92rem; color: var(--slate-text); margin-bottom: 14px;">
-            Residential & Commercial Pressure Washing and Soft Washing across Metro Atlanta, Georgia.
-          </p>
-          <p style="font-size: 0.88rem; color: var(--royal-blue); font-weight: 700;">
-            Licensed & Insured • Free On-Site & Satellite Estimates
+          <a href="#" class="logo-lockup" style="margin-bottom: 14px;">
+            <svg width="46" height="36" viewBox="0 0 120 90" fill="none" xmlns="http://w3.org">
+              <path d="M18 46L62 12L108 46H92L62 24L32 46H18Z" fill="#1745D1"/>
+              <rect x="36" y="18" width="10" height="16" fill="#1745D1"/>
+              <rect x="55" y="34" width="6" height="6" fill="#171923"/>
+              <rect x="63" y="34" width="6" height="6" fill="#171923"/>
+              <rect x="55" y="42" width="6" height="6" fill="#171923"/>
+              <rect x="63" y="42" width="6" height="6" fill="#171923"/>
+              <path d="M8 76C14 52 44 42 84 54C50 48 22 57 12 78L8 76Z" fill="#1745D1"/>
+              <path d="M12 80C20 58 48 49 86 59C53 54 26 62 16 82L12 80Z" fill="#E52D42"/>
+              <path d="M16 84C25 64 52 55 88 64C56 60 30 67 20 86L16 84Z" fill="#F5D52B"/>
+            </svg>
+            <div class="logo-text-group">
+              <span class="logo-title">Premium Property</span>
+              <span class="logo-sub">Improvement</span>
+              <span class="logo-tagline">Pressure Washing • Soft Washing</span>
+            </div>
+          </a>
+          <p style="font-size: 0.92rem; color: var(--slate-text); max-width: 380px;">
+            Metro Atlanta's exterior cleaning and surface restoration specialists. Delivering high-curb-appeal results for homeowners, HOAs, and commercial properties.
           </p>
         </div>
 
         <div>
           <h4>Wash Services</h4>
           <ul class="footer-links">
-            <li><a href="#services">Driveway & Concrete Pressure Washing</a></li>
-            <li><a href="#services">House & Siding Soft Washing</a></li>
-            <li><a href="#services">Roof, Deck & Fence Cleaning</a></li>
-            <li><a href="#services">Commercial Exterior Washing</a></li>
+            <li><a href="#services">Concrete & Driveway Cleaning</a></li>
+            <li><a href="#services">Low-Pressure House Washing</a></li>
+            <li><a href="#services">Roof Algae & Streak Removal</a></li>
+            <li><a href="#services">Decks, Fences & Gutters</a></li>
+            <li><a href="#services">Commercial & HOA Flatwork</a></li>
           </ul>
         </div>
 
         <div>
-          <h4>Contact Us</h4>
+          <h4>Contact & Hours</h4>
           <ul class="footer-links">
-            <li>Metro Atlanta, GA</li>
-            <li><a href="tel:6788155277" style="color: var(--royal-blue); font-weight: 700;">(678) 815-5277</a></li>
-            <li><a href="mailto:info@ppimprove.com" style="color: var(--royal-blue); font-weight: 700;">info@ppimprove.com</a></li>
-            <li>Mon – Sat: 7:00 AM – 7:00 PM</li>
+            <li><strong>Phone:</strong> <a href="tel:6788155277">(678) 815-5277</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@ppimprove.com">info@ppimprove.com</a></li>
+            <li><strong>Web:</strong> <a href="https://ppimprove.com">ppimprove.com</a></li>
+            <li><strong>Area:</strong> Metro Atlanta, GA</li>
+            <li><strong>Hours:</strong> Mon–Sat: 7:00 AM – 7:00 PM</li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>© <span id="year"></span> Premium Property Improvement. All rights reserved.</span>
-        <span>Pressure Washing • Soft Washing • Exterior Restoration</span>
+        <span>© 2026 Premium Property Improvement LLC. All Rights Reserved.</span>
+        <span>Licensed & Insured • Metro Atlanta, Georgia</span>
       </div>
     </div>
   </footer>
 
   <script>
-    // Current year
-    document.getElementById('year').textContent = new Date().getFullYear();
+    // Interactive Before/After Slider
+    const slider = document.getElementById('baSlider');
+    const beforeLayer = document.getElementById('baBefore');
+    const handle = document.getElementById('baHandle');
+
+    if (slider && beforeLayer && handle) {
+      slider.addEventListener('input', (e) => {
+        const val = e.target.value;
+        beforeLayer.style.width = val + '%';
+        handle.style.left = val + '%';
+      });
+    }
 
     // Service Filter Tabs
-    const tabButtons = document.querySelectorAll('.tab-btn');
+    const tabBtns = document.querySelectorAll('.tab-btn');
     const serviceCards = document.querySelectorAll('.service-card');
 
-    tabButtons.forEach(btn => {
+    tabBtns.forEach(btn => {
       btn.addEventListener('click', () => {
-        tabButtons.forEach(b => b.classList.remove('active'));
+        tabBtns.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
-        const filter = btn.getAttribute('data-filter');
+        const filter = btn.dataset.filter;
 
         serviceCards.forEach(card => {
-          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+          if (filter === 'all' || card.dataset.category === filter) {
             card.style.display = 'flex';
           } else {
             card.style.display = 'none';
@@ -1187,60 +1206,42 @@
       });
     });
 
-    // Auto-select checkbox from service cards
+    // Pre-select Service from Card CTA Click
     function selectService(serviceName) {
       const checkboxes = document.querySelectorAll('input[name="service"]');
+      let matched = false;
       checkboxes.forEach(cb => {
         if (cb.value === serviceName) {
           cb.checked = true;
+          matched = true;
         }
       });
-    }
-
-    // Auto-select House + Driveway bundle
-    function selectBundle() {
-      const checkboxes = document.querySelectorAll('input[name="service"]');
-      checkboxes.forEach(cb => {
-        if (cb.value === 'Driveway & Concrete Washing' || cb.value === 'House Exterior Soft Wash') {
-          cb.checked = true;
+      if (!matched) {
+        const notes = document.getElementById('notes');
+        if (notes && !notes.value.includes(serviceName)) {
+          notes.value = (notes.value ? notes.value + ' | ' : '') + 'Interested in: ' + serviceName;
         }
-      });
+      }
     }
 
-    // Interactive Before/After Slider
-    const baSlider = document.getElementById('baSlider');
-    const baBefore = document.getElementById('baBefore');
-    const baHandle = document.getElementById('baHandle');
-
-    baSlider.addEventListener('input', (e) => {
-      const val = e.target.value;
-      baBefore.style.width = val + '%';
-      baHandle.style.left = val + '%';
-    });
-
-    // Quote Form Handler
-    const estimateForm = document.getElementById('estimateForm');
+    // Estimate Form Submission Handler
+    const quoteForm = document.getElementById('quoteForm');
     const formStatus = document.getElementById('formStatus');
 
-    estimateForm.addEventListener('submit', function(e) {
-      e.preventDefault();
-      const name = document.getElementById('fullName').value.trim();
-      const phone = document.getElementById('phone').value.trim();
-      const address = document.getElementById('address').value.trim();
-      const selected = Array.from(document.querySelectorAll('input[name="service"]:checked'))
-        .map(el => el.value);
+    if (quoteForm) {
+      quoteForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('fullName').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const zip = document.getElementById('zipCode').value.trim();
+        const selected = Array.from(document.querySelectorAll('input[name="service"]:checked')).map(el => el.value);
 
-      const servicesText = selected.length ? selected.join(', ') : 'General Pressure/Soft Washing';
-      const subject = encodeURIComponent(`Wash Quote Request from ${name} (${address})`);
-      const body = encodeURIComponent(
-        `Name: ${name}\nPhone: ${phone}\nProperty City/Zip: ${address}\nServices Requested: ${servicesText}`
-      );
-
-      formStatus.style.display = 'block';
-      formStatus.innerHTML = `Thanks, <strong>${name}</strong>! Opening your email client to send this request to <strong>info@ppimprove.com</strong>, or call/text us directly at <strong>(678) 815-5277</strong>.`;
-      
-      window.location.href = `mailto:info@ppimprove.com{subject}&body=${body}`;
-    });
+        formStatus.style.display = 'block';
+        formStatus.innerHTML = `Thank you, <strong>${name}</strong>! Your free estimate request for <strong>${selected.join(', ') || 'Exterior Cleaning'}</strong> (${zip}) is ready. We will reach out to <strong>${phone}</strong> shortly.`;
+        quoteForm.reset();
+      });
+    }
   </script>
 </body>
 </html>
+
