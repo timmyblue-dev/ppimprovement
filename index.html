@@ -384,59 +384,137 @@
       font-weight: 900;
     }
 
-    /* Dark Mode Section: Soft Wash vs Pressure Wash Comparison */
-    .method-grid {
+    /* Dark Mode Section: Completed Work / Proven Results Gallery */
+    .results-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 28px;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 24px;
     }
 
-    .method-card {
+    .result-card {
       background-color: var(--charcoal-surface);
       border-radius: 12px;
-      padding: 32px;
+      overflow: hidden;
       border: 1px solid rgba(255, 255, 255, 0.08);
-      border-top: 4px solid var(--royal-blue);
+      display: flex;
+      flex-direction: column;
     }
 
-    .method-card.soft {
-      border-top-color: var(--bright-yellow);
+    .result-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      user-select: none;
+      background-color: #2A2E3D;
     }
 
-    .method-card h3 {
-      font-size: 1.32rem;
+    .result-layer {
+      position: absolute;
+      inset: 0;
+    }
+
+    .result-after {
+      background: linear-gradient(135deg, #E2E8F0 0%, #F8FAFC 55%, #CBD5E1 100%);
+    }
+
+    .result-before {
+      width: 50%;
+      overflow: hidden;
+      border-right: 3px solid var(--bright-yellow);
+    }
+
+    .result-before.driveway {
+      background: linear-gradient(135deg, #523A2E 0%, #3E3A32 55%, #2B2822 100%);
+    }
+
+    .result-before.siding {
+      background: linear-gradient(135deg, #3C4D3A 0%, #4E5B45 55%, #2D362B 100%);
+    }
+
+    .result-before.walkway {
+      background: linear-gradient(135deg, #393B3F 0%, #4D4E47 55%, #26272B 100%);
+    }
+
+    .result-tag {
+      position: absolute;
+      top: 12px;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 0.7rem;
       font-weight: 800;
-      margin-bottom: 10px;
       text-transform: uppercase;
+      letter-spacing: 0.08em;
+      z-index: 3;
+      pointer-events: none;
     }
 
-    .method-card p {
-      color: var(--light-muted);
-      font-size: 0.95rem;
-      margin-bottom: 18px;
+    .result-tag.before {
+      left: 12px;
+      background-color: var(--deep-charcoal);
+      color: var(--bright-yellow);
     }
 
-    .method-list {
-      list-style: none;
+    .result-tag.after {
+      right: 12px;
+      background-color: var(--royal-blue);
+      color: var(--pure-white);
     }
 
-    .method-list li {
-      padding: 8px 0;
-      font-size: 0.92rem;
+    .result-handle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background-color: var(--royal-blue);
+      color: var(--pure-white);
+      border: 2.5px solid var(--pure-white);
       display: flex;
       align-items: center;
-      gap: 10px;
-      color: var(--pure-white);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-    }
-
-    .method-list li:last-child {
-      border-bottom: none;
-    }
-
-    .method-list li span {
-      color: var(--bright-yellow);
+      justify-content: center;
       font-weight: 900;
+      font-size: 0.85rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    .result-slider {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      cursor: ew-resize;
+      z-index: 10;
+    }
+
+    .result-body {
+      padding: 20px 22px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .result-body h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--pure-white);
+    }
+
+    .result-detail-tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--bright-yellow);
+      background-color: rgba(245, 213, 43, 0.12);
+      border: 1px solid rgba(245, 213, 43, 0.3);
+      padding: 4px 10px;
+      border-radius: 999px;
     }
 
     /* Light Mode Section: High-Converting Pricing Pitch */
@@ -832,7 +910,7 @@
 
       <nav class="nav-links">
         <a href="#services">Wash Services</a>
-        <a href="#process">Soft vs. Pressure</a>
+        <a href="#results">Proven Results</a>
         <a href="#pricing">Pricing</a>
         <a href="#quote" class="btn btn-primary" style="padding: 11px 22px;">Get Free Estimate</a>
       </nav>
@@ -937,36 +1015,62 @@
     </div>
   </section>
 
-  <!-- SECTION 3 (DARK MODE): Soft Wash vs. Pressure Wash Comparison -->
-  <section class="section-dark" id="process">
+  <!-- SECTION 3 (DARK MODE): Completed Work / Proven Results -->
+  <section class="section-dark" id="results">
     <div class="container">
       <div class="section-header">
-        <span class="section-eyebrow">The Right Method For Every Surface</span>
-        <h2>Soft Washing vs. Pressure Washing</h2>
-        <p>We match calibrated water volume, heat, and commercial-grade detergents to each material on your property for a deeper, longer-lasting clean.</p>
+        <span class="section-eyebrow">Proven Results</span>
+        <h2>See The Difference</h2>
+        <p>Real transformations across driveways, siding, and commercial exteriors—without the risk of surface damage.</p>
       </div>
 
-      <div class="method-grid">
-        <div class="method-card soft">
-          <h3>Low-Pressure Soft Washing</h3>
-          <p>Uses gentle water flow paired with specialized algaecides and surfactants to eliminate organic growth at the spore level—keeping exteriors cleaner up to 3× longer.</p>
-          <ul class="method-list">
-            <li><span>✓</span> Best for: Vinyl siding, Hardie board, stucco, painted wood, and roofs</li>
-            <li><span>✓</span> Gently rinses delicate trim, seals, and architectural finishes</li>
-            <li><span>✓</span> Eliminates green algae, black mold, mildew, and spider webs</li>
-            <li><span>✓</span> Plant-safe pre-wetting and thorough fresh-water rinse</li>
-          </ul>
+      <div class="results-grid">
+        <!-- Card 1 — Concrete Driveway -->
+        <div class="result-card">
+          <div class="result-media" data-split-card>
+            <div class="result-layer result-after"></div>
+            <div class="result-layer result-before driveway"></div>
+            <span class="result-tag before">Before</span>
+            <span class="result-tag after">After</span>
+            <div class="result-handle">↔</div>
+            <input type="range" min="10" max="90" value="50" class="result-slider" aria-label="Slide to compare before and after concrete driveway restoration" />
+          </div>
+          <div class="result-body">
+            <h3>Driveway &amp; Sidewalk Restoration</h3>
+            <span class="result-detail-tag">Removed Georgia red clay, algae &amp; tire marks</span>
+          </div>
         </div>
 
-        <div class="method-card">
-          <h3>High-Flow Pressure Washing</h3>
-          <p>Uses calibrated water volume and commercial rotary surface cleaners to deep-clean porous masonry and hardscapes with even, consistent results.</p>
-          <ul class="method-list">
-            <li><span>✓</span> Best for: Concrete driveways, sidewalks, brick pavers, and stone</li>
-            <li><span>✓</span> Uniform, streak-free cleaning across large flatwork areas</li>
-            <li><span>✓</span> Removes embedded Georgia red clay, moss, and slick algae</li>
-            <li><span>✓</span> Followed by a post-treatment to brighten and slow regrowth</li>
-          </ul>
+        <!-- Card 2 — House Siding -->
+        <div class="result-card">
+          <div class="result-media" data-split-card>
+            <div class="result-layer result-after"></div>
+            <div class="result-layer result-before siding"></div>
+            <span class="result-tag before">Before</span>
+            <span class="result-tag after">After</span>
+            <div class="result-handle">↔</div>
+            <input type="range" min="10" max="90" value="50" class="result-slider" aria-label="Slide to compare before and after soft-wash house exterior" />
+          </div>
+          <div class="result-body">
+            <h3>Soft-Wash House Exterior</h3>
+            <span class="result-detail-tag">Eliminated green mildew &amp; pollen buildup</span>
+          </div>
+        </div>
+
+        <!-- Card 3 — Commercial Walkway -->
+        <div class="result-card">
+          <div class="result-media" data-split-card>
+            <div class="result-layer result-after"></div>
+            <div class="result-layer result-before walkway"></div>
+            <span class="result-tag before">Before</span>
+            <span class="result-tag after">After</span>
+            <div class="result-handle">↔</div>
+            <input type="range" min="10" max="90" value="50" class="result-slider" aria-label="Slide to compare before and after storefront and entryway wash" />
+          </div>
+          <div class="result-body">
+            <h3>Storefront &amp; Entryway Wash</h3>
+            <span class="result-detail-tag">Deep-cleaned high-traffic concrete &amp; curbs</span>
+          </div>
         </div>
       </div>
     </div>
@@ -1166,6 +1270,20 @@
   </footer>
 
   <script>
+    // Interactive Before/After split sliders for Completed Work cards
+    document.querySelectorAll('[data-split-card]').forEach((card) => {
+      const slider = card.querySelector('.result-slider');
+      const beforeLayer = card.querySelector('.result-before');
+      const handle = card.querySelector('.result-handle');
+      if (slider && beforeLayer && handle) {
+        slider.addEventListener('input', (e) => {
+          const val = e.target.value;
+          beforeLayer.style.width = val + '%';
+          handle.style.left = val + '%';
+        });
+      }
+    });
+
     function selectService(serviceName) {
       const checkboxes = document.querySelectorAll('#quoteForm input[name="service"]');
       checkboxes.forEach((cb) => {
@@ -1186,3 +1304,4 @@
   </script>
 </body>
 </html>
+
