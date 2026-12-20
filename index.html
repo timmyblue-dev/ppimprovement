@@ -223,6 +223,7 @@
       margin-bottom: 20px;
       color: var(--deep-charcoal);
       text-transform: uppercase;
+      text-align: left;
     }
 
     .hero h1 span {
@@ -234,6 +235,7 @@
       color: var(--slate-text);
       margin: 0 auto 32px;
       max-width: 670px;
+      text-align: center;
     }
 
     .hero-actions {
@@ -323,33 +325,6 @@
       font-size: 1.02rem;
     }
 
-    /* Filter Tabs */
-    .division-tabs {
-      display: flex;
-      justify-content: center;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 36px;
-    }
-
-    .tab-btn {
-      padding: 9px 18px;
-      border-radius: 999px;
-      border: 1.5px solid var(--royal-blue);
-      background: var(--pure-white);
-      color: var(--royal-blue);
-      font-weight: 800;
-      font-size: 0.82rem;
-      text-transform: uppercase;
-      cursor: pointer;
-      transition: all 0.2s;
-    }
-
-    .tab-btn.active {
-      background: var(--royal-blue);
-      color: var(--pure-white);
-    }
-
     /* Service Cards Grid */
     .services-grid {
       display: grid;
@@ -373,19 +348,6 @@
     .service-card:hover {
       transform: translateY(-3px);
       box-shadow: var(--shadow-md);
-    }
-
-    .card-badge {
-      display: inline-block;
-      font-size: 0.72rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      padding: 4px 10px;
-      border-radius: 4px;
-      margin-bottom: 14px;
-      background-color: var(--royal-blue-tint);
-      color: var(--royal-blue);
     }
 
     .service-card h3 {
@@ -854,7 +816,7 @@
     </div>
   </header>
 
-  <!-- SECTION 1 (CLEAN LIGHT HERO): Updated Headline, Copy & Trust Markers -->
+  <!-- SECTION 1 (CLEAN LIGHT HERO): Updated Headline Alignment, Copy & Trust Markers -->
   <section class="hero">
     <div class="container hero-inner">
       <div class="hero-eyebrow">
@@ -865,16 +827,16 @@
         <span>Exceptionally Clean Exteriors.</span>...Lasting Curb Appeal
       </h1>
       <p>
-        Transform dull, weathered concrete, siding, roofs, and decks in a single visit. Our soft-wash and rotary surface systems lift stubborn red clay, algae, and black streaks—delivering instant curb appeal with upfront estimate pricing.
+        Transform dull, weathered concrete, siding, roofs, and decks in a single visit. Our soft-wash and rotary surface systems lift stubborn organic build-up including red clay, algae, and black streaks—delivering instant curb appeal with upfront estimate pricing.
       </p>
       <div class="hero-actions">
         <a href="#quote" class="btn btn-primary">Get a Free Estimate</a>
         <a href="tel:6788155277" class="btn btn-outline">Call or Text (678) 815-5277</a>
       </div>
       <div class="hero-trust-row">
-        <div class="hero-trust-item"><span class="hero-trust-marker"></span> Surface-Matched Wash Chemistry</div>
-        <div class="hero-trust-item"><span class="hero-trust-marker red"></span> Commercial Rotary & Soft-Wash Systems</div>
-        <div class="hero-trust-item"><span class="hero-trust-marker yellow"></span> Same-Day Estimates • Licensed & Insured</div>
+        <div class="hero-trust-item"><span class="hero-trust-marker"></span> Residential &amp; Commercial</div>
+        <div class="hero-trust-item"><span class="hero-trust-marker red"></span> Same-Day Estimates</div>
+        <div class="hero-trust-item"><span class="hero-trust-marker yellow"></span> 100% Satisfaction Guaranteed</div>
       </div>
     </div>
   </section>
@@ -885,22 +847,14 @@
       <div class="section-header">
         <span class="section-eyebrow">Exterior Restoration Specialists</span>
         <h2>Pressure & Soft Washing Services</h2>
-        <p>Every exterior material responds best to calibrated pressure and targeted cleaning chemistry. Filter below to explore our residential and commercial wash services.</p>
-      </div>
-
-      <div class="division-tabs" role="tablist">
-        <button class="tab-btn active" data-filter="all">All Wash Services</button>
-        <button class="tab-btn" data-filter="pressure">Pressure Washing</button>
-        <button class="tab-btn" data-filter="softwash">Soft Washing</button>
-        <button class="tab-btn" data-filter="commercial">Commercial</button>
+        <p>Every exterior material responds best to calibrated pressure and targeted cleaning chemistry. Explore our residential and commercial wash services below.</p>
       </div>
 
       <div class="services-grid">
         <!-- Card 1 -->
-        <div class="service-card" data-category="pressure">
+        <div class="service-card">
           <div>
-            <span class="card-badge">High-Flow Surface Cleaning</span>
-            <h3>Driveways, Sidewalks & Concrete</h3>
+            <h3>Driveways, Sidewalks &amp; Concrete</h3>
             <p>Commercial rotary surface cleaners and targeted pre-treatments lift deep-set Georgia red clay, algae, tire marks, and organic stains evenly for a bright, uniform finish.</p>
             <ul class="service-list">
               <li>Concrete Driveways & Walkways</li>
@@ -913,10 +867,9 @@
         </div>
 
         <!-- Card 2 -->
-        <div class="service-card" data-category="softwash">
+        <div class="service-card">
           <div>
-            <span class="card-badge">Low-Pressure Soft Wash</span>
-            <h3>House Siding & Roof Washing</h3>
+            <h3>House Siding &amp; Roof Washing</h3>
             <p>Gentle, biodegradable soft wash solutions neutralize algae, mildew, and black streaks at the root—restoring crisp color to your siding and shingles.</p>
             <ul class="service-list">
               <li>Vinyl, Hardie Plank & Painted Siding</li>
@@ -929,10 +882,9 @@
         </div>
 
         <!-- Card 3 -->
-        <div class="service-card" data-category="softwash">
+        <div class="service-card">
           <div>
-            <span class="card-badge">Wood & Detail Care</span>
-            <h3>Decks, Fences & Gutter Brightening</h3>
+            <h3>Decks, Fences &amp; Gutters</h3>
             <p>Restore weathered wood fibers and strip oxidized tiger stripes from aluminum gutters to make your entire exterior look freshly maintained.</p>
             <ul class="service-list">
               <li>Pressure-Treated & Cedar Deck Washing</li>
@@ -945,10 +897,9 @@
         </div>
 
         <!-- Card 4 -->
-        <div class="service-card" data-category="commercial">
+        <div class="service-card">
           <div>
-            <span class="card-badge">Commercial & HOA</span>
-            <h3>Storefronts, Dumpster Pads & Fleets</h3>
+            <h3>Storefronts &amp; Dumpster Pads</h3>
             <p>Scheduled or one-time exterior cleaning for retail centers, restaurants, HOA common areas, and multi-family properties across Metro Atlanta.</p>
             <ul class="service-list">
               <li>Storefront Sidewalks & Entryways</li>
@@ -1158,19 +1109,6 @@
         baHandle.style.left = val + '%';
       });
     }
-
-    const tabs = document.querySelectorAll('.tab-btn');
-    const cards = document.querySelectorAll('.service-card');
-    tabs.forEach((tab) => {
-      tab.addEventListener('click', () => {
-        tabs.forEach((t) => t.classList.remove('active'));
-        tab.classList.add('active');
-        const filter = tab.dataset.filter;
-        cards.forEach((card) => {
-          card.style.display = (filter === 'all' || card.dataset.category === filter) ? 'flex' : 'none';
-        });
-      });
-    });
 
     function selectService(serviceName) {
       const checkboxes = document.querySelectorAll('#quoteForm input[name="service"]');
