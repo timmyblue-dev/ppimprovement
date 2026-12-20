@@ -189,11 +189,11 @@
       color: var(--deep-charcoal);
       padding: 84px 0 92px;
       border-bottom: 1px solid var(--border-subtle);
-      text-align: center;
+      text-align: left;
     }
 
     .hero-inner {
-      max-width: 840px;
+      max-width: 900px;
       margin: 0 auto;
     }
 
@@ -224,6 +224,7 @@
       color: var(--deep-charcoal);
       text-transform: uppercase;
       text-align: left;
+      max-width: 18ch;
     }
 
     .hero h1 span {
@@ -233,14 +234,14 @@
     .hero p {
       font-size: 1.12rem;
       color: var(--slate-text);
-      margin: 0 auto 32px;
-      max-width: 670px;
-      text-align: center;
+      margin: 0 0 32px;
+      max-width: 720px;
+      text-align: left;
     }
 
     .hero-actions {
       display: flex;
-      justify-content: center;
+      justify-content: flex-start;
       flex-wrap: wrap;
       gap: 14px;
       margin-bottom: 40px;
@@ -248,7 +249,7 @@
 
     .hero-trust-row {
       display: flex;
-      justify-content: center;
+      justify-content: flex-start;
       flex-wrap: wrap;
       gap: 24px;
       font-size: 0.9rem;
@@ -770,6 +771,9 @@
         padding: 56px 0 64px;
         text-align: left;
       }
+      .hero h1 {
+        max-width: none;
+      }
       .hero-actions, .hero-trust-row {
         justify-content: flex-start;
       }
@@ -816,7 +820,7 @@
     </div>
   </header>
 
-  <!-- SECTION 1 (CLEAN LIGHT HERO): Updated Headline Alignment, Copy & Trust Markers -->
+  <!-- SECTION 1 (CLEAN LIGHT HERO): Left-Aligned Editorial Hierarchy & Trust Markers -->
   <section class="hero">
     <div class="container hero-inner">
       <div class="hero-eyebrow">
@@ -847,7 +851,7 @@
       <div class="section-header">
         <span class="section-eyebrow">Exterior Restoration Specialists</span>
         <h2>Pressure & Soft Washing Services</h2>
-        <p>Every exterior material responds best to calibrated pressure and targeted cleaning chemistry. Explore our residential and commercial wash services below.</p>
+        <p>Explore our residential and commercial wash services below.</p>
       </div>
 
       <div class="services-grid">
@@ -863,7 +867,7 @@
               <li>Pool Decks & Retaining Walls</li>
             </ul>
           </div>
-          <a href="#quote" class="btn btn-primary" onclick="selectService('Driveway & Concrete Washing')">Estimate Concrete Wash</a>
+          <a href="#quote" class="btn btn-primary" onclick="selectService('Driveway & Concrete Washing')">Concrete Wash Estimate</a>
         </div>
 
         <!-- Card 2 -->
@@ -878,7 +882,7 @@
               <li>Soffits, Fascia & Exterior Trim</li>
             </ul>
           </div>
-          <a href="#quote" class="btn btn-primary" onclick="selectService('House Exterior Soft Wash')">Estimate House Soft Wash</a>
+          <a href="#quote" class="btn btn-primary" onclick="selectService('House Exterior Soft Wash')">House Wash Estimate</a>
         </div>
 
         <!-- Card 3 -->
@@ -893,7 +897,7 @@
               <li>Exterior Gutter Oxidation Removal</li>
             </ul>
           </div>
-          <a href="#quote" class="btn btn-primary" onclick="selectService('Deck, Fence & Patio Cleaning')">Estimate Deck & Fence Wash</a>
+          <a href="#quote" class="btn btn-primary" onclick="selectService('Deck, Fence & Patio Cleaning')">Deck & Fence Wash Estimate</a>
         </div>
 
         <!-- Card 4 -->
@@ -908,7 +912,7 @@
               <li>Drive-Thrus & Parking Lot Curbs</li>
             </ul>
           </div>
-          <a href="#quote" class="btn btn-primary" onclick="selectService('Commercial Exterior Cleaning')">Estimate Commercial Wash</a>
+          <a href="#quote" class="btn btn-primary" onclick="selectService('Commercial Exterior Cleaning')">Commercial Wash Estimate</a>
         </div>
       </div>
     </div>
