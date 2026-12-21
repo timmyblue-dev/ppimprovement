@@ -295,7 +295,9 @@
     }
 
     .section-eyebrow {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
       font-size: 0.78rem;
       font-weight: 800;
       text-transform: uppercase;
@@ -306,6 +308,14 @@
 
     .section-dark .section-eyebrow {
       color: var(--bright-yellow);
+    }
+
+    .section-dark .section-eyebrow::before,
+    .section-dark .section-eyebrow::after {
+      content: "";
+      width: 44px;
+      height: 1px;
+      background-color: rgba(255, 255, 255, 0.25);
     }
 
     .section-header h2 {
@@ -384,7 +394,7 @@
       font-weight: 900;
     }
 
-    /* Dark Mode Section: Completed Work / Proven Results Gallery */
+    /* Dark Mode Section: Completed Work / Proven Results Gallery (Still Half-Before / Half-After) */
     .results-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
@@ -393,9 +403,9 @@
 
     .result-card {
       background-color: var(--charcoal-surface);
-      border-radius: 12px;
+      border-radius: 14px;
       overflow: hidden;
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.10);
       display: flex;
       flex-direction: column;
     }
@@ -404,44 +414,48 @@
       position: relative;
       width: 100%;
       aspect-ratio: 4 / 3;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
       overflow: hidden;
-      user-select: none;
       background-color: #2A2E3D;
     }
 
-    .result-layer {
-      position: absolute;
-      inset: 0;
+    .result-half {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      background-size: cover;
+      background-position: center;
     }
 
-    .result-after {
-      background: linear-gradient(135deg, #E2E8F0 0%, #F8FAFC 55%, #CBD5E1 100%);
+    /* Placeholder gradients until still photos are attached */
+    .result-half.before.driveway {
+      background: linear-gradient(160deg, #4B4942 0%, #33312B 55%, #23211C 100%);
+    }
+    .result-half.after.driveway {
+      background: linear-gradient(160deg, #E2E6EC 0%, #CBD2DA 55%, #B4BCC6 100%);
     }
 
-    .result-before {
-      width: 50%;
-      overflow: hidden;
-      border-right: 3px solid var(--bright-yellow);
+    .result-half.before.siding {
+      background: linear-gradient(160deg, #566343 0%, #3E4831 55%, #2A3122 100%);
+    }
+    .result-half.after.siding {
+      background: linear-gradient(160deg, #EEF2F5 0%, #D9E0E6 55%, #C1C9D1 100%);
     }
 
-    .result-before.driveway {
-      background: linear-gradient(135deg, #523A2E 0%, #3E3A32 55%, #2B2822 100%);
+    .result-half.before.porch {
+      background: linear-gradient(160deg, #45433D 0%, #2E2D29 55%, #1E1D1A 100%);
     }
-
-    .result-before.siding {
-      background: linear-gradient(135deg, #3C4D3A 0%, #4E5B45 55%, #2D362B 100%);
-    }
-
-    .result-before.walkway {
-      background: linear-gradient(135deg, #393B3F 0%, #4D4E47 55%, #26272B 100%);
+    .result-half.after.porch {
+      background: linear-gradient(160deg, #DFD5C5 0%, #CBBFA9 55%, #B4A68E 100%);
     }
 
     .result-tag {
       position: absolute;
       top: 12px;
       padding: 4px 10px;
-      border-radius: 4px;
-      font-size: 0.7rem;
+      border-radius: 5px;
+      font-size: 0.68rem;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.08em;
@@ -461,46 +475,15 @@
       color: var(--pure-white);
     }
 
-    .result-handle {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      background-color: var(--royal-blue);
-      color: var(--pure-white);
-      border: 2.5px solid var(--pure-white);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 900;
-      font-size: 0.85rem;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
-      pointer-events: none;
-      z-index: 5;
-    }
-
-    .result-slider {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      opacity: 0;
-      cursor: ew-resize;
-      z-index: 10;
-    }
-
     .result-body {
       padding: 20px 22px 24px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 12px;
     }
 
     .result-body h3 {
-      font-size: 1.12rem;
+      font-size: 1.18rem;
       font-weight: 800;
       color: var(--pure-white);
     }
@@ -508,12 +491,12 @@
     .result-detail-tag {
       display: inline-block;
       align-self: flex-start;
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: var(--bright-yellow);
-      background-color: rgba(245, 213, 43, 0.12);
-      border: 1px solid rgba(245, 213, 43, 0.3);
-      padding: 4px 10px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--pure-white);
+      background-color: rgba(23, 25, 35, 0.55);
+      border: 1.5px solid var(--bright-yellow);
+      padding: 6px 14px;
       border-radius: 999px;
     }
 
@@ -1104,7 +1087,7 @@
     </div>
   </section>
 
-  <!-- SECTION 3 (DARK MODE): Completed Work / Proven Results -->
+  <!-- SECTION 3 (DARK MODE): Completed Work / Proven Results (Still Half-Before / Half-After) -->
   <section class="section-dark" id="results">
     <div class="container">
       <div class="section-header">
@@ -1116,13 +1099,14 @@
       <div class="results-grid">
         <!-- Card 1 — Concrete Driveway -->
         <div class="result-card">
-          <div class="result-media" data-split-card>
-            <div class="result-layer result-after"></div>
-            <div class="result-layer result-before driveway"></div>
-            <span class="result-tag before">Before</span>
-            <span class="result-tag after">After</span>
-            <div class="result-handle">↔</div>
-            <input type="range" min="10" max="90" value="50" class="result-slider" aria-label="Slide to compare before and after concrete driveway restoration" />
+          <div class="result-media">
+            <!-- Replace background-image URLs with your exported still half-before / half-after images -->
+            <div class="result-half before driveway" aria-label="Before driveway and sidewalk restoration">
+              <span class="result-tag before">Before</span>
+            </div>
+            <div class="result-half after driveway" aria-label="After driveway and sidewalk restoration">
+              <span class="result-tag after">After</span>
+            </div>
           </div>
           <div class="result-body">
             <h3>Driveway &amp; Sidewalk Restoration</h3>
@@ -1132,13 +1116,13 @@
 
         <!-- Card 2 — House Siding -->
         <div class="result-card">
-          <div class="result-media" data-split-card>
-            <div class="result-layer result-after"></div>
-            <div class="result-layer result-before siding"></div>
-            <span class="result-tag before">Before</span>
-            <span class="result-tag after">After</span>
-            <div class="result-handle">↔</div>
-            <input type="range" min="10" max="90" value="50" class="result-slider" aria-label="Slide to compare before and after soft-wash house exterior" />
+          <div class="result-media">
+            <div class="result-half before siding" aria-label="Before soft-wash house exterior">
+              <span class="result-tag before">Before</span>
+            </div>
+            <div class="result-half after siding" aria-label="After soft-wash house exterior">
+              <span class="result-tag after">After</span>
+            </div>
           </div>
           <div class="result-body">
             <h3>Soft-Wash House Exterior</h3>
@@ -1146,19 +1130,19 @@
           </div>
         </div>
 
-        <!-- Card 3 — Commercial Walkway -->
+        <!-- Card 3 — Porch & Entryway -->
         <div class="result-card">
-          <div class="result-media" data-split-card>
-            <div class="result-layer result-after"></div>
-            <div class="result-layer result-before walkway"></div>
-            <span class="result-tag before">Before</span>
-            <span class="result-tag after">After</span>
-            <div class="result-handle">↔</div>
-            <input type="range" min="10" max="90" value="50" class="result-slider" aria-label="Slide to compare before and after storefront and entryway wash" />
+          <div class="result-media">
+            <div class="result-half before porch" aria-label="Before porch and entryway cleaning">
+              <span class="result-tag before">Before</span>
+            </div>
+            <div class="result-half after porch" aria-label="After porch and entryway cleaning">
+              <span class="result-tag after">After</span>
+            </div>
           </div>
           <div class="result-body">
-            <h3>Storefront &amp; Entryway Wash</h3>
-            <span class="result-detail-tag">Deep-cleaned high-traffic concrete &amp; curbs</span>
+            <h3>Porch &amp; Entryway Cleaning</h3>
+            <span class="result-detail-tag">Deep-cleaned high-traffic concrete &amp; brick</span>
           </div>
         </div>
       </div>
@@ -1400,20 +1384,6 @@
   </div>
 
   <script>
-    // Interactive Before/After split sliders for Completed Work cards
-    document.querySelectorAll('[data-split-card]').forEach((card) => {
-      const slider = card.querySelector('.result-slider');
-      const beforeLayer = card.querySelector('.result-before');
-      const handle = card.querySelector('.result-handle');
-      if (slider && beforeLayer && handle) {
-        slider.addEventListener('input', (e) => {
-          const val = e.target.value;
-          beforeLayer.style.width = val + '%';
-          handle.style.left = val + '%';
-        });
-      }
-    });
-
     function selectService(serviceName) {
       const checkboxes = document.querySelectorAll('#quoteForm input[name="service"]');
       checkboxes.forEach((cb) => {
