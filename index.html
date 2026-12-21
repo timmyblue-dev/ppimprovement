@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Premium Property Improvement | Pressure Washing & Soft Washing in Metro Atlanta</title>
   <meta name="description" content="Metro Atlanta's premier pressure washing and soft washing specialists. Safe low-pressure house washing, roof cleaning, concrete driveways, decks, and commercial exterior restoration." />
+  <link rel="preload" as="image" href="/assets/hero-exterior.webp" type="image/webp" />
 
   <style>
     :root {
@@ -185,11 +186,28 @@
 
     /* Clean, Punchy Hero Section */
     .hero {
+      position: relative;
       background-color: var(--clean-white);
+      background-image:
+        linear-gradient(
+          90deg,
+          rgba(245, 243, 239, 0.95) 0%,
+          rgba(245, 243, 239, 0.82) 52%,
+          rgba(245, 243, 239, 0.28) 100%
+        ),
+        url("/assets/hero-exterior.webp");
+      background-size: cover;
+      background-position: right center;
+      background-repeat: no-repeat;
       color: var(--deep-charcoal);
       padding: 84px 0 92px;
       border-bottom: 1px solid var(--border-subtle);
       text-align: left;
+    }
+
+    .hero > .container {
+      position: relative;
+      z-index: 1;
     }
 
     .hero-inner {
@@ -942,6 +960,15 @@
         display: none;
       }
       .hero {
+        background-image:
+          linear-gradient(
+            180deg,
+            rgba(245, 243, 239, 0.94) 0%,
+            rgba(245, 243, 239, 0.86) 65%,
+            rgba(245, 243, 239, 0.55) 100%
+          ),
+          url("/assets/hero-exterior.webp");
+        background-position: center bottom;
         padding: 56px 0 64px;
         text-align: left;
       }
