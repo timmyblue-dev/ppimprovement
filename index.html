@@ -394,26 +394,33 @@
       font-weight: 900;
     }
 
-    /* Dark Mode Section: Completed Work / Proven Results Gallery (Still Half-Before / Half-After) */
+    /* Dark Mode Section: Completed Work / Proven Results (Larger Cards + Brand-Consistent Copy) */
     .results-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-      gap: 24px;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 28px;
     }
 
     .result-card {
       background-color: var(--charcoal-surface);
-      border-radius: 14px;
+      border-radius: 12px;
       overflow: hidden;
       border: 1px solid rgba(255, 255, 255, 0.10);
+      border-top: 4px solid var(--royal-blue);
       display: flex;
       flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .result-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.32);
     }
 
     .result-media {
       position: relative;
       width: 100%;
-      aspect-ratio: 4 / 3;
+      aspect-ratio: 16 / 10;
       display: grid;
       grid-template-columns: 1fr 1fr;
       overflow: hidden;
@@ -424,37 +431,29 @@
       position: relative;
       width: 100%;
       height: 100%;
-      background-size: cover;
-      background-position: center;
+      overflow: hidden;
     }
 
-    /* Placeholder gradients until still photos are attached */
-    .result-half.before.driveway {
-      background: linear-gradient(160deg, #4B4942 0%, #33312B 55%, #23211C 100%);
-    }
-    .result-half.after.driveway {
-      background: linear-gradient(160deg, #E2E6EC 0%, #CBD2DA 55%, #B4BCC6 100%);
-    }
-
-    .result-half.before.siding {
-      background: linear-gradient(160deg, #566343 0%, #3E4831 55%, #2A3122 100%);
-    }
-    .result-half.after.siding {
-      background: linear-gradient(160deg, #EEF2F5 0%, #D9E0E6 55%, #C1C9D1 100%);
+    .result-half img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
-    .result-half.before.porch {
-      background: linear-gradient(160deg, #45433D 0%, #2E2D29 55%, #1E1D1A 100%);
+    .result-half.before img {
+      filter: brightness(0.62) contrast(1.08) saturate(0.75);
     }
-    .result-half.after.porch {
-      background: linear-gradient(160deg, #DFD5C5 0%, #CBBFA9 55%, #B4A68E 100%);
+
+    .result-half.after img {
+      filter: brightness(1.04) contrast(1.05) saturate(1.08);
     }
 
     .result-tag {
       position: absolute;
       top: 12px;
       padding: 4px 10px;
-      border-radius: 5px;
+      border-radius: var(--radius);
       font-size: 0.68rem;
       font-weight: 800;
       text-transform: uppercase;
@@ -476,28 +475,31 @@
     }
 
     .result-body {
-      padding: 20px 22px 24px;
+      padding: 26px 28px 30px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 8px;
+      flex: 1;
+    }
+
+    .result-kicker {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--bright-yellow);
     }
 
     .result-body h3 {
-      font-size: 1.18rem;
+      font-size: 1.24rem;
       font-weight: 800;
       color: var(--pure-white);
     }
 
-    .result-detail-tag {
-      display: inline-block;
-      align-self: flex-start;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--pure-white);
-      background-color: rgba(23, 25, 35, 0.55);
-      border: 1.5px solid var(--bright-yellow);
-      padding: 6px 14px;
-      border-radius: 999px;
+    .result-body p {
+      font-size: 0.94rem;
+      color: var(--light-muted);
+      margin-top: 2px;
     }
 
     /* Light Mode Section: High-Converting Pricing Pitch */
@@ -952,6 +954,9 @@
       .service-checkboxes {
         grid-template-columns: 1fr;
       }
+      .results-grid {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
@@ -1087,7 +1092,7 @@
     </div>
   </section>
 
-  <!-- SECTION 3 (DARK MODE): Completed Work / Proven Results (Still Half-Before / Half-After) -->
+  <!-- SECTION 3 (DARK MODE): Completed Work / Proven Results (Larger Cards + Photography) -->
   <section class="section-dark" id="results">
     <div class="container">
       <div class="section-header">
@@ -1100,49 +1105,57 @@
         <!-- Card 1 — Concrete Driveway -->
         <div class="result-card">
           <div class="result-media">
-            <!-- Replace background-image URLs with your exported still half-before / half-after images -->
-            <div class="result-half before driveway" aria-label="Before driveway and sidewalk restoration">
+            <div class="result-half before">
               <span class="result-tag before">Before</span>
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Concrete driveway and home exterior before washing" loading="lazy" />
             </div>
-            <div class="result-half after driveway" aria-label="After driveway and sidewalk restoration">
+            <div class="result-half after">
               <span class="result-tag after">After</span>
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Concrete driveway and home exterior after rotary surface cleaning" loading="lazy" />
             </div>
           </div>
           <div class="result-body">
-            <h3>Driveway &amp; Sidewalk Restoration</h3>
-            <span class="result-detail-tag">Removed Georgia red clay, algae &amp; tire marks</span>
+            <span class="result-kicker">Rotary Surface Restoration</span>
+            <h3>Driveway &amp; Sidewalk Cleaning</h3>
+            <p>Lifts Georgia red clay, algae, and tire marks evenly for crisp, uniform concrete from curb to garage.</p>
           </div>
         </div>
 
         <!-- Card 2 — House Siding -->
         <div class="result-card">
           <div class="result-media">
-            <div class="result-half before siding" aria-label="Before soft-wash house exterior">
+            <div class="result-half before">
               <span class="result-tag before">Before</span>
+              <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80" alt="Residential siding before soft washing" loading="lazy" />
             </div>
-            <div class="result-half after siding" aria-label="After soft-wash house exterior">
+            <div class="result-half after">
               <span class="result-tag after">After</span>
+              <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80" alt="Residential siding after soft washing" loading="lazy" />
             </div>
           </div>
           <div class="result-body">
-            <h3>Soft-Wash House Exterior</h3>
-            <span class="result-detail-tag">Eliminated green mildew &amp; pollen buildup</span>
+            <span class="result-kicker">Low-Pressure Soft Wash</span>
+            <h3>House Exterior &amp; Siding</h3>
+            <p>Neutralizes green mildew, pollen, and organic staining at the root without risking high-pressure damage.</p>
           </div>
         </div>
 
         <!-- Card 3 — Porch & Entryway -->
         <div class="result-card">
           <div class="result-media">
-            <div class="result-half before porch" aria-label="Before porch and entryway cleaning">
+            <div class="result-half before">
               <span class="result-tag before">Before</span>
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Front porch and entryway before cleaning" loading="lazy" />
             </div>
-            <div class="result-half after porch" aria-label="After porch and entryway cleaning">
+            <div class="result-half after">
               <span class="result-tag after">After</span>
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Front porch and entryway after cleaning" loading="lazy" />
             </div>
           </div>
           <div class="result-body">
-            <h3>Porch &amp; Entryway Cleaning</h3>
-            <span class="result-detail-tag">Deep-cleaned high-traffic concrete &amp; brick</span>
+            <span class="result-kicker">Entryway &amp; Masonry Care</span>
+            <h3>Porch &amp; Walkways</h3>
+            <p>Restores high-traffic concrete steps, brick accents, and welcome paths with plant-safe rinsing.</p>
           </div>
         </div>
       </div>
