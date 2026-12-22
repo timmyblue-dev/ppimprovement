@@ -21,6 +21,7 @@
       --slate-text: #4A5568;
       --light-muted: #CBD5E1;
       --border-subtle: #E2E8F0;
+      --border-dark: rgba(255, 255, 255, 0.12);
       --radius: 8px;
       --shadow-sm: 0 2px 10px rgba(23, 25, 35, 0.06);
       --shadow-md: 0 12px 30px rgba(23, 25, 35, 0.10);
@@ -168,6 +169,16 @@
       background-color: var(--royal-blue-tint);
     }
 
+    .section-dark .btn-outline {
+      color: var(--pure-white);
+      border-color: rgba(255, 255, 255, 0.55);
+    }
+
+    .section-dark .btn-outline:hover {
+      background-color: rgba(255, 255, 255, 0.08);
+      border-color: var(--pure-white);
+    }
+
     /* Alternating Theme Sections */
     .section-light {
       background-color: var(--clean-white);
@@ -184,7 +195,7 @@
       color: var(--pure-white);
     }
 
-    /* Clean, Punchy Hero Section */
+    /* Clean, Punchy Hero Section (Light Mode) */
     .hero {
       position: relative;
       background-color: var(--clean-white);
@@ -354,7 +365,7 @@
       font-size: 1.02rem;
     }
 
-    /* Service Cards Grid */
+    /* Service Cards Grid (Dark Section Contrast) */
     .services-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
@@ -362,11 +373,11 @@
     }
 
     .service-card {
-      background: var(--pure-white);
+      background: var(--charcoal-surface);
       border-radius: 12px;
       padding: 28px;
-      box-shadow: var(--shadow-sm);
-      border: 1px solid var(--border-subtle);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+      border: 1px solid var(--border-dark);
       border-top: 4px solid var(--royal-blue);
       display: flex;
       flex-direction: column;
@@ -376,19 +387,19 @@
 
     .service-card:hover {
       transform: translateY(-3px);
-      box-shadow: var(--shadow-md);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
     }
 
     .service-card h3 {
       font-size: 1.2rem;
       font-weight: 800;
       margin-bottom: 10px;
-      color: var(--deep-charcoal);
+      color: var(--pure-white);
     }
 
     .service-card p {
       font-size: 0.93rem;
-      color: var(--slate-text);
+      color: var(--light-muted);
       margin-bottom: 16px;
     }
 
@@ -404,11 +415,12 @@
       align-items: center;
       gap: 8px;
       font-weight: 500;
+      color: var(--pure-white);
     }
 
     .service-list li::before {
       content: "✓";
-      color: var(--royal-blue);
+      color: var(--bright-yellow);
       font-weight: 900;
     }
 
@@ -479,7 +491,7 @@
       margin-top: 2px;
     }
 
-    /* Light Mode Section: High-Converting Pricing Pitch */
+    /* Dark Mode Section: High-Converting Pricing Pitch */
     .pricing-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
@@ -488,11 +500,11 @@
     }
 
     .pricing-card {
-      background: var(--pure-white);
+      background: var(--charcoal-surface);
       border-radius: 14px;
       padding: 32px 28px;
-      border: 1px solid var(--border-subtle);
-      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-dark);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -502,12 +514,12 @@
 
     .pricing-card:hover {
       transform: translateY(-4px);
-      box-shadow: var(--shadow-md);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
     }
 
     .pricing-card.featured {
       border: 2.5px solid var(--royal-blue);
-      box-shadow: var(--shadow-md);
+      box-shadow: 0 14px 34px rgba(23, 69, 209, 0.25);
     }
 
     .pricing-badge {
@@ -530,20 +542,20 @@
       font-size: 1.15rem;
       font-weight: 900;
       text-transform: uppercase;
-      color: var(--deep-charcoal);
+      color: var(--pure-white);
       margin-bottom: 6px;
     }
 
     .pricing-tier-desc {
       font-size: 0.9rem;
-      color: var(--slate-text);
+      color: var(--light-muted);
       margin-bottom: 20px;
     }
 
     .pricing-amount-wrap {
       padding: 18px 0;
-      border-top: 1px solid var(--border-subtle);
-      border-bottom: 1px solid var(--border-subtle);
+      border-top: 1px solid var(--border-dark);
+      border-bottom: 1px solid var(--border-dark);
       margin-bottom: 22px;
     }
 
@@ -553,7 +565,7 @@
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: var(--slate-text);
+      color: var(--light-muted);
       margin-bottom: 2px;
     }
 
@@ -562,7 +574,7 @@
       font-size: 2.4rem;
       font-weight: 900;
       line-height: 1.05;
-      color: var(--royal-blue);
+      color: var(--bright-yellow);
     }
 
     .pricing-note-inline {
@@ -583,36 +595,37 @@
       display: flex;
       align-items: flex-start;
       gap: 9px;
-      color: var(--deep-charcoal);
+      color: var(--pure-white);
       font-weight: 500;
     }
 
     .pricing-features li::before {
       content: "✓";
-      color: var(--royal-blue);
+      color: var(--bright-yellow);
       font-weight: 900;
       flex-shrink: 0;
     }
 
-    .pricing-footnote {
+    .section-dark .pricing-footnote {
       text-align: center;
       margin-top: 28px;
       font-size: 0.88rem;
-      color: var(--slate-text);
+      color: var(--light-muted);
       font-weight: 500;
     }
 
-    /* Dark Mode Section: Package Bundle Banner */
+    /* Light Mode Section: Package Bundle Banner */
     .bundle-box {
-      background-color: var(--charcoal-surface);
+      background-color: var(--pure-white);
       border-radius: 14px;
       padding: 40px;
       display: grid;
       grid-template-columns: 1.4fr 0.6fr;
       gap: 28px;
       align-items: center;
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border-subtle);
       border-left: 6px solid var(--royal-blue);
+      box-shadow: var(--shadow-sm);
     }
 
     .bundle-box h3 {
@@ -620,19 +633,19 @@
       font-weight: 900;
       text-transform: uppercase;
       margin-bottom: 10px;
-      color: var(--pure-white);
+      color: var(--deep-charcoal);
     }
 
     .bundle-box h3 span {
-      color: var(--bright-yellow);
+      color: var(--royal-blue);
     }
 
     .bundle-box p {
-      color: var(--light-muted);
+      color: var(--slate-text);
       font-size: 0.98rem;
     }
 
-    /* Dedicated Estimate Form Section */
+    /* Dedicated Estimate Form Section (Dark Mode Contrast) */
     .quote-section-grid {
       display: grid;
       grid-template-columns: 0.9fr 1.1fr;
@@ -645,11 +658,11 @@
       font-weight: 900;
       text-transform: uppercase;
       margin-bottom: 14px;
-      color: var(--deep-charcoal);
+      color: var(--pure-white);
     }
 
     .quote-info p {
-      color: var(--slate-text);
+      color: var(--light-muted);
       font-size: 1.02rem;
       margin-bottom: 24px;
     }
@@ -662,10 +675,10 @@
     }
 
     .direct-contact-list li {
-      background: var(--pure-white);
+      background: var(--charcoal-surface);
       padding: 16px 20px;
       border-radius: 10px;
-      border: 1px solid var(--border-subtle);
+      border: 1px solid var(--border-dark);
       border-left: 4px solid var(--royal-blue);
       font-size: 0.95rem;
     }
@@ -675,14 +688,14 @@
       font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: var(--slate-text);
+      color: var(--light-muted);
       margin-bottom: 2px;
     }
 
     .direct-contact-list a,
     .direct-contact-list span {
       font-weight: 700;
-      color: var(--royal-blue);
+      color: var(--bright-yellow);
       font-size: 1.05rem;
     }
 
@@ -691,7 +704,7 @@
       color: var(--deep-charcoal);
       border-radius: 12px;
       padding: 32px;
-      box-shadow: var(--shadow-md);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
       border: 1px solid var(--border-subtle);
       border-top: 5px solid var(--royal-blue);
     }
@@ -980,7 +993,7 @@
     </div>
   </header>
 
-  <!-- SECTION 1 (CLEAN LIGHT HERO): Left-Aligned Editorial Hierarchy & Trust Markers -->
+  <!-- SECTION 1 (LIGHT HERO): Left-Aligned Editorial Hierarchy & Trust Markers -->
   <section class="hero">
     <div class="container hero-inner">
       <div class="hero-eyebrow">
@@ -1005,8 +1018,8 @@
     </div>
   </section>
 
-  <!-- SECTION 2 (PURE WHITE): Core Pressure & Soft Washing Services -->
-  <section class="section-white" id="services">
+  <!-- SECTION 2 (DARK MODE): Core Pressure & Soft Washing Services -->
+  <section class="section-dark" id="services">
     <div class="container">
       <div class="section-header">
         <span class="section-eyebrow">Exterior Restoration Specialists</span>
@@ -1127,8 +1140,8 @@
     </div>
   </section>
 
-  <!-- SECTION 4 (LIGHT MODE): High-Converting Pricing Pitch -->
-  <section class="section-light" id="pricing">
+  <!-- SECTION 4 (DARK MODE): High-Converting Pricing Pitch -->
+  <section class="section-dark" id="pricing">
     <div class="container">
       <div class="section-header">
         <span class="section-eyebrow">Upfront, Honest Pricing</span>
@@ -1201,8 +1214,8 @@
     </div>
   </section>
 
-  <!-- SECTION 5 (DARK MODE): Bundle & Save Banner -->
-  <section class="section-dark" style="padding: 60px 0;">
+  <!-- SECTION 5 (LIGHT MODE): Bundle & Save Banner -->
+  <section class="section-light" style="padding: 60px 0;">
     <div class="container">
       <div class="bundle-box">
         <div>
@@ -1217,8 +1230,8 @@
     </div>
   </section>
 
-  <!-- SECTION 6 (LIGHT MODE): Dedicated Free Estimate Form -->
-  <section class="section-light" id="quote">
+  <!-- SECTION 6 (DARK MODE): Dedicated Free Estimate Form -->
+  <section class="section-dark" id="quote">
     <div class="container quote-section-grid">
       <div class="quote-info">
         <span class="section-eyebrow">Fast, Transparent Pricing</span>
