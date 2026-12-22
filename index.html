@@ -412,7 +412,7 @@
       font-weight: 900;
     }
 
-    /* Dark Mode Section: Completed Work / Proven Results (Larger Cards + Photography) */
+    /* Light Mode Section: Completed Work / Proven Results */
     .results-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
@@ -420,11 +420,12 @@
     }
 
     .result-card {
-      background-color: var(--charcoal-surface);
+      background-color: var(--pure-white);
       border-radius: 12px;
       overflow: hidden;
-      border: 1px solid rgba(255, 255, 255, 0.10);
+      border: 1px solid var(--border-subtle);
       border-top: 4px solid var(--royal-blue);
+      box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
       transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -432,64 +433,22 @@
 
     .result-card:hover {
       transform: translateY(-3px);
-      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.32);
+      box-shadow: var(--shadow-md);
     }
 
     .result-media {
       position: relative;
       width: 100%;
       aspect-ratio: 16 / 10;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
       overflow: hidden;
-      background-color: #2A2E3D;
+      background-color: var(--clean-white);
     }
 
-    .result-half {
-      position: relative;
-      width: 100%;
-      height: 100%;
-      overflow: hidden;
-    }
-
-    .result-half img {
+    .result-media img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
-    }
-
-    .result-half.before img {
-      filter: brightness(0.62) contrast(1.08) saturate(0.75);
-    }
-
-    .result-half.after img {
-      filter: brightness(1.04) contrast(1.05) saturate(1.08);
-    }
-
-    .result-tag {
-      position: absolute;
-      top: 12px;
-      padding: 4px 10px;
-      border-radius: var(--radius);
-      font-size: 0.68rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      z-index: 3;
-      pointer-events: none;
-    }
-
-    .result-tag.before {
-      left: 12px;
-      background-color: var(--deep-charcoal);
-      color: var(--bright-yellow);
-    }
-
-    .result-tag.after {
-      right: 12px;
-      background-color: var(--royal-blue);
-      color: var(--pure-white);
     }
 
     .result-body {
@@ -505,18 +464,18 @@
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.12em;
-      color: var(--bright-yellow);
+      color: var(--royal-blue);
     }
 
     .result-body h3 {
       font-size: 1.24rem;
       font-weight: 800;
-      color: var(--pure-white);
+      color: var(--deep-charcoal);
     }
 
     .result-body p {
       font-size: 0.94rem;
-      color: var(--light-muted);
+      color: var(--slate-text);
       margin-top: 2px;
     }
 
@@ -1119,8 +1078,8 @@
     </div>
   </section>
 
-  <!-- SECTION 3 (DARK MODE): Completed Work / Proven Results (Larger Cards + Photography) -->
-  <section class="section-dark" id="results">
+  <!-- SECTION 3 (LIGHT MODE): Completed Work / Proven Results -->
+  <section class="section-white" id="results">
     <div class="container">
       <div class="section-header">
         <span class="section-eyebrow">Proven Results</span>
@@ -1132,14 +1091,7 @@
         <!-- Card 1 — Concrete Driveway -->
         <div class="result-card">
           <div class="result-media">
-            <div class="result-half before">
-              <span class="result-tag before">Before</span>
-              <img src="Driveway%20Image.png" alt="Concrete driveway and home exterior before washing" loading="lazy" />
-            </div>
-            <div class="result-half after">
-              <span class="result-tag after">After</span>
-              <img src="Driveway%20Image.png" alt="Concrete driveway and home exterior after rotary surface cleaning" loading="lazy" />
-            </div>
+            <img src="Driveway%20Image.png" alt="Concrete driveway and home exterior" loading="lazy" />
           </div>
           <div class="result-body">
             <span class="result-kicker">Rotary Surface Restoration</span>
@@ -1151,14 +1103,7 @@
         <!-- Card 2 — House Siding -->
         <div class="result-card">
           <div class="result-media">
-            <div class="result-half before">
-              <span class="result-tag before">Before</span>
-              <img src="SidingImage.jpg" alt="Residential siding before soft washing" loading="lazy" />
-            </div>
-            <div class="result-half after">
-              <span class="result-tag after">After</span>
-              <img src="SidingImage.jpg" alt="Residential siding after soft washing" loading="lazy" />
-            </div>
+            <img src="SidingImage.jpg" alt="Residential house siding" loading="lazy" />
           </div>
           <div class="result-body">
             <span class="result-kicker">Low-Pressure Soft Wash</span>
@@ -1170,14 +1115,7 @@
         <!-- Card 3 — Porch & Entryway -->
         <div class="result-card">
           <div class="result-media">
-            <div class="result-half before">
-              <span class="result-tag before">Before</span>
-              <img src="DoorwayImage.jpg" alt="Front porch and entryway before cleaning" loading="lazy" />
-            </div>
-            <div class="result-half after">
-              <span class="result-tag after">After</span>
-              <img src="DoorwayImage.jpg" alt="Front porch and entryway after cleaning" loading="lazy" />
-            </div>
+            <img src="DoorwayImage.jpg" alt="Front porch and entryway" loading="lazy" />
           </div>
           <div class="result-body">
             <span class="result-kicker">Entryway &amp; Masonry Care</span>
