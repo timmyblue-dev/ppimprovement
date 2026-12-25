@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Premium Property Improvement | Pressure Washing & Soft Washing in Metro Atlanta</title>
-  <meta name="description" content="Metro Atlanta's premier pressure washing and soft washing specialists. Safe low-pressure house washing, roof cleaning, concrete driveways, decks, and commercial exterior restoration." />
+  <title>Premium Property Improvement | Pressure Washing & Soft Washing in Georgia</title>
+  <meta name="description" content="Georgia's premier pressure washing and soft washing specialists. Safe low-pressure house washing, roof cleaning, concrete driveways, decks, and commercial exterior restoration." />
   <link rel="preload" as="image" href="Hero%20Image.png" type="image/png" />
 
   <style>
@@ -985,8 +985,8 @@
       </a>
 
       <nav class="nav-links">
-        <a href="#services">Wash Services</a>
-        <a href="#results">Proven Results</a>
+        <a href="#services">Services</a>
+        <a href="#results">Results</a>
         <a href="#pricing">Pricing</a>
         <a href="#quote" class="btn btn-primary" style="padding: 11px 22px;">Get Free Estimate</a>
       </nav>
@@ -998,7 +998,7 @@
     <div class="container hero-inner">
       <div class="hero-eyebrow">
         <span class="accent-bar"></span>
-        <span>Metro Atlanta Pressure Washing & Soft Washing</span>
+        <span>Georgia Pressure Washing & Soft Washing</span>
       </div>
       <h1>
         <span>Exceptionally Clean Exteriors.</span>...Lasting Curb Appeal
@@ -1077,7 +1077,7 @@
         <div class="service-card">
           <div>
             <h3>Storefronts &amp; Multi-Family</h3>
-            <p>Scheduled or one-time exterior cleaning for retail centers, restaurants, HOA common areas, and multi-family properties across Metro Atlanta.</p>
+            <p>Scheduled or one-time exterior cleaning for retail centers, restaurants, HOA common areas, and multi-family properties across Georgia.</p>
             <ul class="service-list">
               <li>Storefront Sidewalks & Entryways</li>
               <li>Hot-Water Degreasing & Dumpster Pads</li>
@@ -1091,11 +1091,11 @@
     </div>
   </section>
 
-  <!-- SECTION 3 (LIGHT MODE): Completed Work / Proven Results -->
+  <!-- SECTION 3 (LIGHT MODE): Completed Work / Results -->
   <section class="section-white" id="results">
     <div class="container">
       <div class="section-header">
-        <span class="section-eyebrow">Proven Results</span>
+        <span class="section-eyebrow">Results</span>
         <h2>See The Difference</h2>
         <p>Real transformations across driveways, siding, and commercial exteriors—without the risk of surface damage.</p>
       </div>
@@ -1248,7 +1248,7 @@
           </li>
           <li>
             <strong>Primary Service Area</strong>
-            <span>Metro Atlanta, GA (Residential &amp; Commercial)</span>
+            <span>Georgia (Residential &amp; Commercial)</span>
           </li>
         </ul>
       </div>
@@ -1337,7 +1337,7 @@
       <div class="footer-grid">
         <div>
           <h4>Premium Property Improvement</h4>
-          <p style="color: var(--slate-text); font-size: 0.94rem;">Residential &amp; commercial pressure washing and soft washing across Metro Atlanta.</p>
+          <p style="color: var(--slate-text); font-size: 0.94rem;">Residential &amp; commercial pressure washing and soft washing across Georgia.</p>
         </div>
         <div>
           <h4>Services</h4>
@@ -1375,6 +1375,8 @@
   </div>
 
   <script>
+    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzyHrHm8c1zmbvsUC_hvXDTeLnl0cSEvnFhAdGZoNBJrKnhsM9THIYPr7nXoZKXGNi9gg/exec';
+
     function selectService(serviceName) {
       const checkboxes = document.querySelectorAll('#quoteForm input[name="service"]');
       checkboxes.forEach((cb) => {
@@ -1418,9 +1420,54 @@
     const quoteForm = document.getElementById('quoteForm');
     const formStatus = document.getElementById('formStatus');
     if (quoteForm && formStatus) {
-      quoteForm.addEventListener('submit', (e) => {
+      quoteForm.addEventListener('submit', async (e) => {
         e.preventDefault();
-        formStatus.style.display = 'block';
+
+        const submitBtn = quoteForm.querySelector('button[type="submit"]');
+        const originalText = submitBtn ? submitBtn.textContent : 'Request Free Estimate';
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Sending...';
+        }
+
+        const selectedServices = Array.from(
+          quoteForm.querySelectorAll('input[name="service"]:checked')
+        ).map((el) => el.value);
+
+        const formData = new FormData();
+        formData.append('fullName', document.getElementById('fullName')?.value.trim() || '');
+        formData.append('phone', document.getElementById('phone')?.value.trim() || '');
+        formData.append('zipCode', document.getElementById('zipCode')?.value.trim() || '');
+        formData.append('email', document.getElementById('email')?.value.trim() || '');
+        formData.append('services', selectedServices.join(', '));
+        formData.append('smsOptIn', document.getElementById('smsOptIn')?.checked ? 'Yes' : 'No');
+        formData.append('privacyAccept', document.getElementById('privacyAccept')?.checked ? 'Yes' : 'No');
+
+        try {
+          await fetch(SCRIPT_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            body: formData
+          });
+
+          formStatus.style.display = 'block';
+          formStatus.style.backgroundColor = '#ECFDF5';
+          formStatus.style.color = '#065F46';
+          formStatus.style.borderColor = '#A7F3D0';
+          formStatus.textContent = 'Thanks! Your estimate request has been received. We will reach out shortly.';
+          quoteForm.reset();
+        } catch (err) {
+          formStatus.style.display = 'block';
+          formStatus.style.backgroundColor = '#FEF2F2';
+          formStatus.style.color = '#991B1B';
+          formStatus.style.borderColor = '#FECACA';
+          formStatus.textContent = 'Something went wrong. Please call or text (678) 815-5277.';
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalText;
+          }
+        }
       });
     }
   </script>
